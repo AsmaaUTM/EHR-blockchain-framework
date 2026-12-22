@@ -1,0 +1,32 @@
+date_utc: 2026-12-16T08:23:51Z
+host: Darwin Asmaas-MacBook-Pro-2.local 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:18:49 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6000 arm64
+docker: 29.2.1
+docker_vm_cpus: 8
+docker_vm_mem_bytes: 10419134464
+node: v20.17.0
+caliper: 0.6.0
+chaincode_deployment: chaincode-as-a-service (image ehr-ccaas:1.0, node:18-alpine)
+containers:
+ca_orderer	hyperledger/fabric-ca:latest
+ca_org1	hyperledger/fabric-ca:latest
+ca_org2	hyperledger/fabric-ca:latest
+couchdb0	couchdb:3.4.2
+couchdb1	couchdb:3.4.2
+ehr-cc-org1	ehr-ccaas:1.0
+ehr-cc-org2	ehr-ccaas:1.0
+orderer.example.com	hyperledger/fabric-orderer:latest
+peer0.org1.example.com	hyperledger/fabric-peer:latest
+peer0.org2.example.com	hyperledger/fabric-peer:latest
+fabric_versions:
+  orderer.example.com: v2.5.16
+  peer0.org1.example.com: v2.5.16
+  peer0.org2.example.com: v2.5.16
+container_limits:
+  ehr-cc-org2: mem=0 nanocpus=0
+  ehr-cc-org1: mem=0 nanocpus=0
+  peer0.org1.example.com: mem=0 nanocpus=0
+  peer0.org2.example.com: mem=0 nanocpus=0
+  couchdb0: mem=0 nanocpus=0
+  couchdb1: mem=0 nanocpus=0
+  orderer.example.com: mem=0 nanocpus=0
+  ca_orderer: mem=0 nanocpus=0

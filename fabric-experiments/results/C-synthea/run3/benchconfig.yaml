@@ -1,0 +1,47 @@
+# Caliper benchmark — realistic workload (Synthea records). Same rounds as the main benchmark.
+# Records come from synthea/prepare-records.js (manifest.csv).
+test:
+  name: EHR revision benchmark — Synthea records
+  description: Identical four rounds to the thesis benchmark, with per-transaction timing.
+  workers:
+    number: 5
+  rounds:
+    - label: "Warmup"
+      txNumber: 200
+      rateControl:
+        type: fixed-load
+        opts:
+          transactionLoad: 2
+      workload:
+        module: revision-experiments/caliper/caliper-synthea-workload.js
+        arguments: { isReadRound: false, isWarmup: true, roundName: "R1_warmup", manifest: "revision-results/synthea/manifest.csv" }
+
+    - label: "Hybrid Create Patient (Metadata Only)"
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 50
+      workload:
+        module: revision-experiments/caliper/caliper-synthea-workload.js
+        arguments: { isReadRound: false, isWarmup: false, roundName: "R2_write50", manifest: "revision-results/synthea/manifest.csv" }
+
+    - label: "Hybrid Read Patient (Cache Hit)"
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      workload:
+        module: revision-experiments/caliper/caliper-synthea-workload.js
+        arguments: { isReadRound: true, isWarmup: false, roundName: "R3_read100", manifest: "revision-results/synthea/manifest.csv" }
+
+    - label: "Stress Test (Write — High Load)"
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 300
+      workload:
+        module: revision-experiments/caliper/caliper-synthea-workload.js
+        arguments: { isReadRound: false, isWarmup: false, roundName: "R4_stress300", manifest: "revision-results/synthea/manifest.csv" }

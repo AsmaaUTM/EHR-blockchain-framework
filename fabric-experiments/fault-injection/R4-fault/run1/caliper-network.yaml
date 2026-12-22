@@ -1,0 +1,37 @@
+## caliper-network-bft4.yaml
+name: Fabric BFT4 Network
+version: '2.0.0'
+
+caliper:
+  blockchain: fabric
+
+channels:
+  - channelName: ehrchannel
+    contracts:
+      - id: ehr
+        version: '1.0'
+
+organizations:
+  - mspid: Org1MSP
+    identities:
+      certificates:
+        - name: 'admin'
+          clientSignedCert:
+            path: '/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp/signcerts/Admin@org1.example.com-cert.pem'
+          clientPrivateKey:
+            path: '/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/crypto-config/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp/keystore/priv_sk'
+    connectionProfile:
+      path: './bft4/connection-org1-bft4.yaml'
+      discover: false
+
+  - mspid: Org2MSP
+    identities:
+      certificates:
+        - name: 'admin'
+          clientSignedCert:
+            path: '/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/crypto-config/peerOrganizations/org2.example.com/users/Admin@org2.example.com/msp/signcerts/Admin@org2.example.com-cert.pem'
+          clientPrivateKey:
+            path: '/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/crypto-config/peerOrganizations/org2.example.com/users/Admin@org2.example.com/msp/keystore/priv_sk'
+    connectionProfile:
+      path: './bft4/connection-org2-bft4.yaml'
+      discover: false

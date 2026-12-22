@@ -1,0 +1,628 @@
+2026.12.16-12:08:31.398[32m info [39m [caliper] [cli-launch-manager] 	Set workspace path: /Users/asmaash/Final/hyperledger-caliper-simulation
+2026.12.16-12:08:31.399[32m info [39m [caliper] [cli-launch-manager] 	Set benchmark configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/caliper/caliper-benchmark-revision.yaml
+2026.12.16-12:08:31.399[32m info [39m [caliper] [cli-launch-manager] 	Set network configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/caliper-network-fabric3.yaml
+2026.12.16-12:08:31.400[32m info [39m [caliper] [cli-launch-manager] 	Set SUT type: fabric
+2026.12.16-12:08:31.405[32m info [39m [caliper] [benchmark-validator] 	No observer specified, will default to `none`
+2026.12.16-12:08:31.405[32m info [39m [caliper] [caliper-engine] 	Starting benchmark flow
+2026.12.16-12:08:31.405[32m info [39m [caliper] [caliper-engine] 	Network configuration attribute "caliper.command.start" is not present, skipping start command
+2026.12.16-12:08:31.799[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing gateway connector compatible with installed SDK: 2.2.20
+2026.12.16-12:08:31.806[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as admin for organization Org1MSP
+2026.12.16-12:08:31.807[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as _Org2MSP_admin for organization Org2MSP
+2026.12.16-12:08:31.809[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Fabric SDK version: 2.2.20; TLS based on Org1MSP: server
+2026.12.16-12:08:31.809[32m info [39m [caliper] [caliper-engine] 	Executed "init" step in 0.001 seconds
+2026.12.16-12:08:31.809[33m warn [39m [caliper] [connectors/v2/FabricGateway] 	Install smart contract not available with Fabric SDK version: 2.2.20
+2026.12.16-12:08:31.809[32m info [39m [caliper] [caliper-engine] 	Executed "install" step in 0 seconds
+2026.12.16-12:08:31.811[32m info [39m [caliper] [monitor.js] 	No resource monitors specified
+2026.12.16-12:08:31.812[32m info [39m [caliper] [default-observer] 	Observer interval set to 5000 milliseconds
+2026.12.16-12:08:31.814[32m info [39m [caliper] [round-orchestrator] 	Preparing worker connections
+2026.12.16-12:08:31.814[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 1 of 5
+2026.12.16-12:08:31.816[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 2 of 5
+2026.12.16-12:08:31.817[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 3 of 5
+2026.12.16-12:08:31.817[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 4 of 5
+2026.12.16-12:08:31.818[32m info [39m [caliper] [worker-orchestrator] 	Launching worker 5 of 5
+2026.12.16-12:08:31.818[32m info [39m [caliper] [worker-orchestrator] 	Messenger not configured, entering configure phase...
+2026.12.16-12:08:31.819[32m info [39m [caliper] [worker-orchestrator] 	No existing workers detected, entering worker launch phase...
+2026.12.16-12:08:31.820[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 5 workers to be connected...
+2026.12.16-12:08:32.085[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /Users/asmaash/Final/hyperledger-caliper-simulation
+2026.12.16-12:08:32.086[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/caliper/caliper-benchmark-revision.yaml
+2026.12.16-12:08:32.086[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/caliper-network-fabric3.yaml
+2026.12.16-12:08:32.086[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.16-12:08:32.094[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /Users/asmaash/Final/hyperledger-caliper-simulation
+2026.12.16-12:08:32.095[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/caliper/caliper-benchmark-revision.yaml
+2026.12.16-12:08:32.095[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/caliper-network-fabric3.yaml
+2026.12.16-12:08:32.095[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.16-12:08:32.102[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /Users/asmaash/Final/hyperledger-caliper-simulation
+2026.12.16-12:08:32.102[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/caliper/caliper-benchmark-revision.yaml
+2026.12.16-12:08:32.102[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/caliper-network-fabric3.yaml
+2026.12.16-12:08:32.102[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.16-12:08:32.112[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /Users/asmaash/Final/hyperledger-caliper-simulation
+2026.12.16-12:08:32.113[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/caliper/caliper-benchmark-revision.yaml
+2026.12.16-12:08:32.113[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/caliper-network-fabric3.yaml
+2026.12.16-12:08:32.113[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.16-12:08:32.122[32m info [39m [caliper] [cli-launch-worker] 	Set workspace path: /Users/asmaash/Final/hyperledger-caliper-simulation
+2026.12.16-12:08:32.123[32m info [39m [caliper] [cli-launch-worker] 	Set benchmark configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/caliper/caliper-benchmark-revision.yaml
+2026.12.16-12:08:32.123[32m info [39m [caliper] [cli-launch-worker] 	Set network configuration path: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/caliper-network-fabric3.yaml
+2026.12.16-12:08:32.123[32m info [39m [caliper] [cli-launch-worker] 	Set SUT type: fabric
+2026.12.16-12:08:32.135[32m info [39m [caliper] [worker-orchestrator] 	5 workers connected, progressing to worker assignment phase.
+2026.12.16-12:08:32.135[32m info [39m [caliper] [worker-orchestrator] 	Workers currently unassigned, awaiting index assignment...
+2026.12.16-12:08:32.135[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 5 workers to be assigned...
+2026.12.16-12:08:32.143[32m info [39m [caliper] [worker-orchestrator] 	5 workers assigned, progressing to worker initialization phase.
+2026.12.16-12:08:32.143[32m info [39m [caliper] [worker-orchestrator] 	Waiting for 5 workers to be ready...
+2026.12.16-12:08:32.144[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#1...
+2026.12.16-12:08:32.144[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#2...
+2026.12.16-12:08:32.144[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#0...
+2026.12.16-12:08:32.144[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#4...
+2026.12.16-12:08:32.144[32m info [39m [caliper] [worker-message-handler] 	Initializing Worker#3...
+2026.12.16-12:08:32.540[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing gateway connector compatible with installed SDK: 2.2.20
+2026.12.16-12:08:32.546[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing gateway connector compatible with installed SDK: 2.2.20
+2026.12.16-12:08:32.550[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as admin for organization Org1MSP
+2026.12.16-12:08:32.555[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing gateway connector compatible with installed SDK: 2.2.20
+2026.12.16-12:08:32.557[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as admin for organization Org1MSP
+2026.12.16-12:08:32.559[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing gateway connector compatible with installed SDK: 2.2.20
+2026.12.16-12:08:32.560[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as _Org2MSP_admin for organization Org2MSP
+2026.12.16-12:08:32.562[32m info [39m [caliper] [worker-message-handler] 	Worker#2 initialized
+2026.12.16-12:08:32.563[32m info [39m [caliper] [FabricConnectorFactory] 	Initializing gateway connector compatible with installed SDK: 2.2.20
+2026.12.16-12:08:32.571[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as admin for organization Org1MSP
+2026.12.16-12:08:32.571[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as _Org2MSP_admin for organization Org2MSP
+2026.12.16-12:08:32.572[32m info [39m [caliper] [worker-message-handler] 	Worker#1 initialized
+2026.12.16-12:08:32.575[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as admin for organization Org1MSP
+2026.12.16-12:08:32.576[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as admin for organization Org1MSP
+2026.12.16-12:08:32.578[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as _Org2MSP_admin for organization Org2MSP
+2026.12.16-12:08:32.580[32m info [39m [caliper] [worker-message-handler] 	Worker#3 initialized
+2026.12.16-12:08:32.581[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as _Org2MSP_admin for organization Org2MSP
+2026.12.16-12:08:32.582[32m info [39m [caliper] [worker-message-handler] 	Worker#0 initialized
+2026.12.16-12:08:32.583[32m info [39m [caliper] [IdentityManager] 	Adding admin (admin=false) as _Org2MSP_admin for organization Org2MSP
+2026.12.16-12:08:32.584[32m info [39m [caliper] [worker-message-handler] 	Worker#4 initialized
+2026.12.16-12:08:32.584[32m info [39m [caliper] [worker-orchestrator] 	5 workers ready, progressing to test preparation phase.
+2026.12.16-12:08:32.584[32m info [39m [caliper] [round-orchestrator] 	Started round 1 (Warmup)
+2026.12.16-12:08:32.585[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#0
+2026.12.16-12:08:32.585[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#0
+2026.12.16-12:08:32.585[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#0
+2026.12.16-12:08:32.585[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#0
+2026.12.16-12:08:32.585[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#4 for Round#0
+2026.12.16-12:08:32.588[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.588[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.589[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.589[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.589[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.795[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:32.795[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:32.797[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.798[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:32.799[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:32.800[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.810[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:32.810[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:32.811[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.822[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:32.822[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:32.823[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.870[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:32.870[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:32.871[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.886[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.886[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:32.886[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 0 is starting...
+2026.12.16-12:08:32.887[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:32.887[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:32.888[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 0 is completed
+2026.12.16-12:08:32.888[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#0
+2026.12.16-12:08:32.894[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.894[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:32.894[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 0 is starting...
+2026.12.16-12:08:32.896[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:32.897[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:32.897[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 0 is completed
+2026.12.16-12:08:32.897[32m info [39m [caliper] [worker-message-handler] 	Worker#4 prepared for Round#0
+2026.12.16-12:08:32.897[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.897[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:32.898[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 0 is starting...
+2026.12.16-12:08:32.899[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:32.900[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:32.900[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 0 is completed
+2026.12.16-12:08:32.900[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#0
+2026.12.16-12:08:32.903[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.903[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:32.903[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is starting...
+2026.12.16-12:08:32.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:32.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:32.905[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 0 is completed
+2026.12.16-12:08:32.905[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#0
+2026.12.16-12:08:32.940[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:32.940[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:32.940[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is starting...
+2026.12.16-12:08:32.941[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:32.942[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:32.942[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 0 is completed
+2026.12.16-12:08:32.942[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#0
+2026.12.16-12:08:32.942[32m info [39m [caliper] [worker-orchestrator] 	5 workers prepared, progressing to test phase.
+2026.12.16-12:08:32.943[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.16-12:08:32.943[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#0
+2026.12.16-12:08:32.943[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#0
+2026.12.16-12:08:32.944[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.944[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.944[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#0
+2026.12.16-12:08:32.944[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#0
+2026.12.16-12:08:32.944[32m info [39m [caliper] [worker-message-handler] 	Worker#4 is starting Round#0
+2026.12.16-12:08:32.944[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.945[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:32.945[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:33.032[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:33.033[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:33.033[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:33.033[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:33.033[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.033[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:33.039[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:33.040[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.097[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.097[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:33.099[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.099[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:33.099[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.16-12:08:33.100[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.16-12:08:33.102[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.102[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:33.102[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.102[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:33.103[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.16-12:08:33.103[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.16-12:08:33.107[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:33.107[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:33.108[32m info [39m [caliper] [caliper-worker] 	Worker #4 starting workload loop
+2026.12.16-12:08:37.962[32m info [39m [caliper] [default-observer] 	[Warmup Round 0 Transaction Info] - Submitted: 98 Succ: 93 Fail:0 Unfinished:5
+2026.12.16-12:08:40.031[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:40.037[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:40.037[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#0
+2026.12.16-12:08:40.050[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:40.053[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:40.053[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#0
+2026.12.16-12:08:40.197[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:40.198[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:40.198[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#0
+2026.12.16-12:08:40.261[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:40.263[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:40.263[32m info [39m [caliper] [worker-message-handler] 	Worker#4 finished Round#0
+2026.12.16-12:08:40.290[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:40.292[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:40.292[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#0
+2026.12.16-12:08:45.300[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.16-12:08:45.302[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.16-12:08:45.318[32m info [39m [caliper] [report-builder] 	
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name   | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|--------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Warmup | 200  | 0    | 39.7            | 0.18            | 0.04            | 0.09            | 39.0             |
++--------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.16-12:08:45.321[32m info [39m [caliper] [round-orchestrator] 	Finished round 1 (Warmup) in 6.19 seconds
+2026.12.16-12:08:45.322[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.16-12:08:45.322[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.16-12:08:50.325[32m info [39m [caliper] [round-orchestrator] 	Started round 2 (Hybrid Create Patient (Metadata Only))
+2026.12.16-12:08:50.330[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#1
+2026.12.16-12:08:50.332[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.336[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#1
+2026.12.16-12:08:50.338[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.347[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#1
+2026.12.16-12:08:50.348[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.350[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#1
+2026.12.16-12:08:50.351[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.352[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#4 for Round#1
+2026.12.16-12:08:50.352[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.444[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.445[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.445[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.445[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.445[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.445[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.446[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.446[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.446[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.446[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.446[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.446[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.447[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.447[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.447[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.510[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.510[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.510[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.510[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.510[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is starting...
+2026.12.16-12:08:50.510[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.510[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 1 is starting...
+2026.12.16-12:08:50.510[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.511[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is starting...
+2026.12.16-12:08:50.511[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 1 is starting...
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:50.511[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 1 is completed
+2026.12.16-12:08:50.511[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:50.512[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#1
+2026.12.16-12:08:50.512[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:50.512[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 1 is completed
+2026.12.16-12:08:50.512[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:50.512[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#1
+2026.12.16-12:08:50.512[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 1 is completed
+2026.12.16-12:08:50.512[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#1
+2026.12.16-12:08:50.513[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:50.513[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 1 is completed
+2026.12.16-12:08:50.513[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#1
+2026.12.16-12:08:50.514[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.515[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.515[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 1 is starting...
+2026.12.16-12:08:50.516[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:08:50.516[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:08:50.516[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 1 is completed
+2026.12.16-12:08:50.516[32m info [39m [caliper] [worker-message-handler] 	Worker#4 prepared for Round#1
+2026.12.16-12:08:50.517[32m info [39m [caliper] [worker-orchestrator] 	5 workers prepared, progressing to test phase.
+2026.12.16-12:08:50.517[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.16-12:08:50.518[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#1
+2026.12.16-12:08:50.518[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#1
+2026.12.16-12:08:50.518[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#1
+2026.12.16-12:08:50.518[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#1
+2026.12.16-12:08:50.518[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.518[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.519[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.519[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.519[32m info [39m [caliper] [worker-message-handler] 	Worker#4 is starting Round#1
+2026.12.16-12:08:50.519[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:08:50.606[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.606[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.606[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.606[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.606[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.607[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.608[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.608[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.608[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.610[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.610[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.610[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.613[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:08:50.613[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:08:50.613[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.679[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.679[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.680[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.16-12:08:50.686[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.686[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.687[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.16-12:08:50.698[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.698[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.699[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.16-12:08:50.703[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.703[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.704[32m info [39m [caliper] [caliper-worker] 	Worker #4 starting workload loop
+2026.12.16-12:08:50.719[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:08:50.719[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:08:50.719[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.16-12:08:55.519[32m info [39m [caliper] [default-observer] 	[Hybrid Create Patient (Metadata Only) Round 1 Transaction Info] - Submitted: 205 Succ: 200 Fail:0 Unfinished:5
+2026.12.16-12:09:00.520[32m info [39m [caliper] [default-observer] 	[Hybrid Create Patient (Metadata Only) Round 1 Transaction Info] - Submitted: 455 Succ: 450 Fail:0 Unfinished:5
+2026.12.16-12:09:05.520[32m info [39m [caliper] [default-observer] 	[Hybrid Create Patient (Metadata Only) Round 1 Transaction Info] - Submitted: 705 Succ: 700 Fail:0 Unfinished:5
+2026.12.16-12:09:10.520[32m info [39m [caliper] [default-observer] 	[Hybrid Create Patient (Metadata Only) Round 1 Transaction Info] - Submitted: 955 Succ: 950 Fail:0 Unfinished:5
+2026.12.16-12:09:11.699[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:11.701[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:11.701[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#1
+2026.12.16-12:09:11.709[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:11.710[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:11.711[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#1
+2026.12.16-12:09:11.717[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:11.718[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:11.718[32m info [39m [caliper] [worker-message-handler] 	Worker#4 finished Round#1
+2026.12.16-12:09:11.727[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:11.728[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:11.728[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#1
+2026.12.16-12:09:11.790[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:11.793[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:11.795[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#1
+2026.12.16-12:09:16.799[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.16-12:09:16.800[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.16-12:09:16.803[32m info [39m [caliper] [report-builder] 	
++---------------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name                                  | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Hybrid Create Patient (Metadata Only) | 1000 | 0    | 50.2            | 0.23            | 0.04            | 0.08            | 50.0             |
++---------------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.16-12:09:16.804[32m info [39m [caliper] [round-orchestrator] 	Finished round 2 (Hybrid Create Patient (Metadata Only)) in 20.105 seconds
+2026.12.16-12:09:16.804[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.16-12:09:16.804[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.16-12:09:21.806[32m info [39m [caliper] [round-orchestrator] 	Started round 3 (Hybrid Read Patient (Cache Hit))
+2026.12.16-12:09:21.808[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#2
+2026.12.16-12:09:21.809[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.810[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#2
+2026.12.16-12:09:21.811[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.819[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#2
+2026.12.16-12:09:21.820[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.820[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#2
+2026.12.16-12:09:21.821[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.821[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#4 for Round#2
+2026.12.16-12:09:21.822[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.901[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:21.902[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:21.902[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:21.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:21.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:21.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:21.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.904[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.906[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:21.906[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:21.906[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.911[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:21.911[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:21.912[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.967[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.967[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:21.967[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 2 is starting...
+2026.12.16-12:09:21.967[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.967[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:21.968[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 2 is starting...
+2026.12.16-12:09:21.968[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:21.969[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:21.969[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:21.969[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 2 is completed
+2026.12.16-12:09:21.969[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#2
+2026.12.16-12:09:21.969[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:21.969[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 2 is completed
+2026.12.16-12:09:21.969[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#2
+2026.12.16-12:09:21.974[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.974[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:21.974[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 2 is starting...
+2026.12.16-12:09:21.975[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:21.975[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:21.975[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.976[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 2 is completed
+2026.12.16-12:09:21.976[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#2
+2026.12.16-12:09:21.976[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:21.976[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 2 is starting...
+2026.12.16-12:09:21.976[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:21.976[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:21.976[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 2 is starting...
+2026.12.16-12:09:21.976[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:21.977[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:21.977[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 2 is completed
+2026.12.16-12:09:21.977[32m info [39m [caliper] [worker-message-handler] 	Worker#4 prepared for Round#2
+2026.12.16-12:09:21.978[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:21.978[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:21.978[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 2 is completed
+2026.12.16-12:09:21.978[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#2
+2026.12.16-12:09:21.978[32m info [39m [caliper] [worker-orchestrator] 	5 workers prepared, progressing to test phase.
+2026.12.16-12:09:21.979[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.16-12:09:21.979[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#2
+2026.12.16-12:09:21.979[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.979[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#2
+2026.12.16-12:09:21.980[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#2
+2026.12.16-12:09:21.980[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.980[32m info [39m [caliper] [worker-message-handler] 	Worker#4 is starting Round#2
+2026.12.16-12:09:21.980[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.980[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:21.981[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#2
+2026.12.16-12:09:21.981[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:22.062[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:22.063[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.125[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.125[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:22.126[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:22.126[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.16-12:09:22.126[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:22.127[32m info [39m [caliper] [caliper-worker] 	Worker #4 starting workload loop
+2026.12.16-12:09:22.127[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.16-12:09:22.127[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.16-12:09:26.987[32m info [39m [caliper] [default-observer] 	[Hybrid Read Patient (Cache Hit) Round 2 Transaction Info] - Submitted: 404 Succ: 401 Fail:0 Unfinished:3
+2026.12.16-12:09:31.986[32m info [39m [caliper] [default-observer] 	[Hybrid Read Patient (Cache Hit) Round 2 Transaction Info] - Submitted: 905 Succ: 900 Fail:0 Unfinished:5
+2026.12.16-12:09:33.184[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:33.184[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:33.184[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#2
+2026.12.16-12:09:33.184[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:33.185[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:33.185[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#2
+2026.12.16-12:09:33.188[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:33.188[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:33.188[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#2
+2026.12.16-12:09:33.190[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:33.191[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:33.191[32m info [39m [caliper] [worker-message-handler] 	Worker#4 finished Round#2
+2026.12.16-12:09:33.193[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:33.196[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:33.196[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#2
+2026.12.16-12:09:38.202[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.16-12:09:38.203[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.16-12:09:38.205[32m info [39m [caliper] [report-builder] 	
++---------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name                            | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Hybrid Read Patient (Cache Hit) | 1000 | 0    | 100.5           | 0.04            | 0.01            | 0.01            | 100.3            |
++---------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.16-12:09:38.206[32m info [39m [caliper] [round-orchestrator] 	Finished round 3 (Hybrid Read Patient (Cache Hit)) in 10.058 seconds
+2026.12.16-12:09:38.206[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.16-12:09:38.206[32m info [39m [caliper] [round-orchestrator] 	Waiting 5 seconds for the next round...
+2026.12.16-12:09:43.208[32m info [39m [caliper] [round-orchestrator] 	Started round 4 (Stress Test (Write — High Load))
+2026.12.16-12:09:43.212[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#0 for Round#3
+2026.12.16-12:09:43.213[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.216[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#1 for Round#3
+2026.12.16-12:09:43.218[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.228[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#2 for Round#3
+2026.12.16-12:09:43.229[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#4 for Round#3
+2026.12.16-12:09:43.229[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.229[32m info [39m [caliper] [worker-message-handler] 	Preparing Worker#3 for Round#3
+2026.12.16-12:09:43.229[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.229[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.321[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.321[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.321[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.325[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.325[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.325[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.325[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.325[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.325[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.326[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.326[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.326[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.326[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.326[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.326[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.385[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.385[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.385[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 3 is starting...
+2026.12.16-12:09:43.386[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:43.387[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:43.387[32m info [39m [caliper] [caliper-worker] 	Info: worker 0 prepare test phase for round 3 is completed
+2026.12.16-12:09:43.387[32m info [39m [caliper] [worker-message-handler] 	Worker#0 prepared for Round#3
+2026.12.16-12:09:43.390[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.390[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.390[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 3 is starting...
+2026.12.16-12:09:43.391[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:43.391[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:43.391[32m info [39m [caliper] [caliper-worker] 	Info: worker 2 prepare test phase for round 3 is completed
+2026.12.16-12:09:43.391[32m info [39m [caliper] [worker-message-handler] 	Worker#2 prepared for Round#3
+2026.12.16-12:09:43.392[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.392[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.392[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.392[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.392[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 3 is starting...
+2026.12.16-12:09:43.392[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 3 is starting...
+2026.12.16-12:09:43.392[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.392[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.392[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 3 is starting...
+2026.12.16-12:09:43.393[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:43.393[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:43.393[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:43.393[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:43.393[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:43.393[32m info [39m [caliper] [caliper-worker] 	Info: worker 4 prepare test phase for round 3 is completed
+2026.12.16-12:09:43.393[32m info [39m [caliper] [caliper-worker] 	Info: worker 1 prepare test phase for round 3 is completed
+2026.12.16-12:09:43.393[32m info [39m [caliper] [worker-message-handler] 	Worker#1 prepared for Round#3
+2026.12.16-12:09:43.393[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:43.394[32m info [39m [caliper] [worker-message-handler] 	Worker#4 prepared for Round#3
+2026.12.16-12:09:43.394[32m info [39m [caliper] [caliper-worker] 	Info: worker 3 prepare test phase for round 3 is completed
+2026.12.16-12:09:43.394[32m info [39m [caliper] [worker-message-handler] 	Worker#3 prepared for Round#3
+2026.12.16-12:09:43.394[32m info [39m [caliper] [worker-orchestrator] 	5 workers prepared, progressing to test phase.
+2026.12.16-12:09:43.394[32m info [39m [caliper] [round-orchestrator] 	Monitors successfully started
+2026.12.16-12:09:43.394[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is starting Round#3
+2026.12.16-12:09:43.394[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is starting Round#3
+2026.12.16-12:09:43.395[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.395[32m info [39m [caliper] [worker-message-handler] 	Worker#4 is starting Round#3
+2026.12.16-12:09:43.395[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.395[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.395[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is starting Round#3
+2026.12.16-12:09:43.395[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is starting Round#3
+2026.12.16-12:09:43.395[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.396[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity admin to a Network Gateway
+2026.12.16-12:09:43.484[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.484[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.484[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.484[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity admin to a Network Gateway
+2026.12.16-12:09:43.485[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user admin
+2026.12.16-12:09:43.486[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Connecting user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Successfully connected user with identity _Org2MSP_admin to a Network Gateway
+2026.12.16-12:09:43.551[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.551[32m info [39m [caliper] [caliper-worker] 	Worker #0 starting workload loop
+2026.12.16-12:09:43.552[32m info [39m [caliper] [caliper-worker] 	Worker #2 starting workload loop
+2026.12.16-12:09:43.552[32m info [39m [caliper] [caliper-worker] 	Worker #3 starting workload loop
+2026.12.16-12:09:43.552[32m info [39m [caliper] [caliper-worker] 	Worker #4 starting workload loop
+2026.12.16-12:09:43.552[32m info [39m [caliper] [connectors/v2/FabricGateway] 	Generating contract map for user _Org2MSP_admin
+2026.12.16-12:09:43.552[32m info [39m [caliper] [caliper-worker] 	Worker #1 starting workload loop
+2026.12.16-12:09:48.395[32m info [39m [caliper] [default-observer] 	[Stress Test (Write — High Load) Round 3 Transaction Info] - Submitted: 1000 Succ: 414 Fail:0 Unfinished:586
+2026.12.16-12:09:50.388[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:50.390[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:50.390[32m info [39m [caliper] [worker-message-handler] 	Worker#0 finished Round#3
+2026.12.16-12:09:50.395[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:50.396[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:50.396[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:50.396[32m info [39m [caliper] [worker-message-handler] 	Worker#3 finished Round#3
+2026.12.16-12:09:50.399[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:50.399[32m info [39m [caliper] [worker-message-handler] 	Worker#2 finished Round#3
+2026.12.16-12:09:50.400[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:50.401[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:50.401[32m info [39m [caliper] [worker-message-handler] 	Worker#1 finished Round#3
+2026.12.16-12:09:50.412[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user admin
+2026.12.16-12:09:50.414[32m info [39m [caliper] [connectors/v2/FabricGateway] 	disconnecting gateway for user _Org2MSP_admin
+2026.12.16-12:09:50.414[32m info [39m [caliper] [worker-message-handler] 	Worker#4 finished Round#3
+2026.12.16-12:09:55.420[32m info [39m [caliper] [default-observer] 	Resetting txCount indicator count
+2026.12.16-12:09:55.421[32m info [39m [caliper] [report-builder] 	### Test result ###
+2026.12.16-12:09:55.426[32m info [39m [caliper] [report-builder] 	
++---------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name                            | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Stress Test (Write — High Load) | 1000 | 0    | 301.5           | 2.85            | 0.12            | 2.29            | 173.7            |
++---------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.16-12:09:55.427[32m info [39m [caliper] [round-orchestrator] 	Finished round 4 (Stress Test (Write — High Load)) in 5.858 seconds
+2026.12.16-12:09:55.427[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.16-12:09:55.428[32m info [39m [caliper] [report-builder] 	### All test results ###
+2026.12.16-12:09:55.431[32m info [39m [caliper] [report-builder] 	
++---------------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+| Name                                  | Succ | Fail | Send Rate (TPS) | Max Latency (s) | Min Latency (s) | Avg Latency (s) | Throughput (TPS) |
+|---------------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Warmup                                | 200  | 0    | 39.7            | 0.18            | 0.04            | 0.09            | 39.0             |
+|---------------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Hybrid Create Patient (Metadata Only) | 1000 | 0    | 50.2            | 0.23            | 0.04            | 0.08            | 50.0             |
+|---------------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Hybrid Read Patient (Cache Hit)       | 1000 | 0    | 100.5           | 0.04            | 0.01            | 0.01            | 100.3            |
+|---------------------------------------|------|------|-----------------|-----------------|-----------------|-----------------|------------------|
+| Stress Test (Write — High Load)       | 1000 | 0    | 301.5           | 2.85            | 0.12            | 2.29            | 173.7            |
++---------------------------------------+------+------+-----------------+-----------------+-----------------+-----------------+------------------+
+
+2026.12.16-12:09:55.447[32m info [39m [caliper] [report-builder] 	Generated report with path /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/Es/run4/report.html
+2026.12.16-12:09:55.447[32m info [39m [caliper] [monitor.js] 	Stopping all monitors
+2026.12.16-12:09:55.447[32m info [39m [caliper] [worker-orchestrator] 	Sending exit message to connected workers
+2026.12.16-12:09:55.448[32m info [39m [caliper] [round-orchestrator] 	Benchmark finished in 82.864 seconds. Total rounds: 4. Successful rounds: 4. Failed rounds: 0.
+2026.12.16-12:09:55.448[32m info [39m [caliper] [caliper-engine] 	Network configuration attribute "caliper.command.end" is not present, skipping end command
+2026.12.16-12:09:55.448[32m info [39m [caliper] [cli-launch-manager] 	Benchmark successfully finished!
+2026.12.16-12:09:55.448[32m info [39m [caliper] [worker-message-handler] 	Worker#0 is exiting
+2026.12.16-12:09:55.448[32m info [39m [caliper] [worker-message-handler] 	Worker#1 is exiting
+2026.12.16-12:09:55.448[32m info [39m [caliper] [worker-message-handler] 	Worker#3 is exiting
+2026.12.16-12:09:55.448[32m info [39m [caliper] [worker-message-handler] 	Worker#4 is exiting
+2026.12.16-12:09:55.448[32m info [39m [caliper] [worker-message-handler] 	Worker#2 is exiting

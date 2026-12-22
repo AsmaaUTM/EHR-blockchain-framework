@@ -1,0 +1,19 @@
+[0;32m[11:07:41] ════════ R4 — run 1 of 1 ════════[0m
+[0;32m[11:07:41] Tearing down all Fabric networks...[0m
+request returned 500 Internal Server Error for API route and version http://%2FUsers%2Fasmaash%2F.docker%2Frun%2Fdocker.sock/v1.53/containers/json?all=1&filters=%7B%22name%22%3A%7B%22dev-peer%22%3Atrue%7D%7D, check if the server supports the requested API version
+request returned 500 Internal Server Error for API route and version http://%2FUsers%2Fasmaash%2F.docker%2Frun%2Fdocker.sock/v1.53/images/json?filters=%7B%22reference%22%3A%7B%22dev-peer%2A%22%3Atrue%7D%7D, check if the server supports the requested API version
+request returned 500 Internal Server Error for API route and version http://%2FUsers%2Fasmaash%2F.docker%2Frun%2Fdocker.sock/v1.53/containers/json, check if the server supports the requested API version
+[0;32m[11:16:10] Fabric 3.0 network: orderers=raft, block=500 tx / 2 MB[0m
+[0;32m[11:16:10] Generating crypto material...[0m
+[0;32m[11:16:10] Generating channel genesis block...[0m
+[34m2026-12-15 11:16:10.315 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-15 11:16:10.334 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-15 11:16:10.334 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/fabric3-raft-large/configtx.yaml
+[34m2026-12-15 11:16:10.337 +03 0004 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-15 11:16:10.337 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-15 11:16:10.337 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+[0;32m[11:16:10] Starting containers (bft4/docker-compose-bft4.yaml)...[0m
+time="2026-12-15T11:16:10+03:00" level=warning msg="/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/docker-compose-bft4.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+unable to get image 'hyperledger/fabric-peer:3.0': request returned 500 Internal Server Error for API route and version http://%2FUsers%2Fasmaash%2F.docker%2Frun%2Fdocker.sock/v1.51/images/hyperledger/fabric-peer:3.0/json, check if the server supports the requested API version
+[1;33m[11:16:32] WARNING: Setup of R4 failed. Retrying once from a clean state...[0m
+[0;32m[11:16:32] Tearing down all Fabric networks...[0m

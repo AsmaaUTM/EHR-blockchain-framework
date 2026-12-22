@@ -1,0 +1,5 @@
+epoch_ms,event,container,detail
+1797494147852,round_start,,
+1797494178297,kill,orderer1.example.com,bft leader
+1797494188870,new_leader,,10 s after kill
+1797494208892,restart,orderer1.example.com,

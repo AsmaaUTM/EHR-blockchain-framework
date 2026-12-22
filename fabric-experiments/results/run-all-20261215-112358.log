@@ -1,0 +1,150 @@
+[0;32m[11:23:58] ════════ R4 — run 1 of 1 ════════[0m
+[0;32m[11:23:58] Tearing down all Fabric networks...[0m
+[0;32m[11:24:04] Fabric 3.0 network: orderers=raft, block=500 tx / 2 MB[0m
+[0;32m[11:24:04] Generating crypto material...[0m
+[0;32m[11:24:04] Generating channel genesis block...[0m
+[34m2026-12-15 11:24:04.356 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-15 11:24:04.375 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-15 11:24:04.375 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/fabric3-raft-large/configtx.yaml
+[34m2026-12-15 11:24:04.378 +03 0004 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-15 11:24:04.378 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-15 11:24:04.378 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+[0;32m[11:24:04] Starting containers (bft4/docker-compose-bft4.yaml)...[0m
+time="2026-12-15T11:24:04+03:00" level=warning msg="/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/docker-compose-bft4.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network bft4_fabric Creating 
+ Network bft4_fabric Created 
+ Volume bft4_peer0.org1.example.com Creating 
+ Volume bft4_peer0.org1.example.com Created 
+ Volume bft4_orderer3.example.com Creating 
+ Volume bft4_orderer3.example.com Created 
+ Volume bft4_couchdb1 Creating 
+ Volume bft4_couchdb1 Created 
+ Volume bft4_orderer4.example.com Creating 
+ Volume bft4_orderer4.example.com Created 
+ Volume bft4_couchdb0 Creating 
+ Volume bft4_couchdb0 Created 
+ Volume bft4_orderer1.example.com Creating 
+ Volume bft4_orderer1.example.com Created 
+ Volume bft4_orderer2.example.com Creating 
+ Volume bft4_orderer2.example.com Created 
+ Volume bft4_peer0.org2.example.com Creating 
+ Volume bft4_peer0.org2.example.com Created 
+ Container orderer3.example.com Creating 
+ Container orderer2.example.com Creating 
+ Container orderer4.example.com Creating 
+ Container couchdb1_bft4 Creating 
+ Container orderer1.example.com Creating 
+ Container couchdb0_bft4 Creating 
+ Container orderer4.example.com Created 
+ Container orderer1.example.com Created 
+ Container orderer3.example.com Created 
+ Container couchdb0_bft4 Created 
+ Container peer0.org1.example.com_bft4 Creating 
+ Container orderer2.example.com Created 
+ Container couchdb1_bft4 Created 
+ Container peer0.org2.example.com_bft4 Creating 
+ Container peer0.org2.example.com_bft4 Created 
+ Container peer0.org1.example.com_bft4 Created 
+ Container orderer4.example.com Starting 
+ Container orderer3.example.com Starting 
+ Container couchdb1_bft4 Starting 
+ Container orderer2.example.com Starting 
+ Container couchdb0_bft4 Starting 
+ Container orderer1.example.com Starting 
+ Container couchdb1_bft4 Started 
+ Container peer0.org2.example.com_bft4 Starting 
+ Container orderer2.example.com Started 
+ Container couchdb0_bft4 Started 
+ Container peer0.org1.example.com_bft4 Starting 
+ Container orderer1.example.com Started 
+ Container orderer3.example.com Started 
+ Container orderer4.example.com Started 
+ Container peer0.org2.example.com_bft4 Started 
+ Container peer0.org1.example.com_bft4 Started 
+[0;32m[11:24:26] All orderers and peers run Fabric 3.0.x[0m
+[0;32m[11:24:26] Joining 4 orderers to ehrchannel...[0m
+[0;32m[11:24:34] Waiting 20 s for the ordering service to elect a leader...[0m
+[0;32m[11:24:54] Joining peers...[0m
+[34m2026-12-15 11:24:54.928 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-15 11:24:55.023 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-15 11:24:55.071 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-15 11:24:55.155 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[0;32m[11:25:00] Deploying EHR chaincode...[0m
+Error: chaincode install failed with status: 500 - failed to invoke backing implementation of 'InstallChaincode': could not build chaincode: docker build failed: docker image build failed: unexpected EOF
+[1;33m[11:25:09] WARNING: Setup of R4 failed. Retrying once from a clean state...[0m
+[0;32m[11:25:09] Tearing down all Fabric networks...[0m
+[0;32m[11:25:17] Fabric 3.0 network: orderers=raft, block=500 tx / 2 MB[0m
+[0;32m[11:25:17] Generating crypto material...[0m
+[0;32m[11:25:18] Generating channel genesis block...[0m
+[34m2026-12-15 11:25:18.090 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-15 11:25:18.108 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-15 11:25:18.108 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/fabric3-raft-large/configtx.yaml
+[34m2026-12-15 11:25:18.111 +03 0004 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-15 11:25:18.111 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-15 11:25:18.112 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+[0;32m[11:25:18] Starting containers (bft4/docker-compose-bft4.yaml)...[0m
+time="2026-12-15T11:25:18+03:00" level=warning msg="/Users/asmaash/Final/hyperledger-caliper-simulation/bft4/docker-compose-bft4.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network bft4_fabric Creating 
+ Network bft4_fabric Created 
+ Volume bft4_orderer3.example.com Creating 
+ Volume bft4_orderer3.example.com Created 
+ Volume bft4_peer0.org1.example.com Creating 
+ Volume bft4_peer0.org1.example.com Created 
+ Volume bft4_orderer1.example.com Creating 
+ Volume bft4_orderer1.example.com Created 
+ Volume bft4_orderer2.example.com Creating 
+ Volume bft4_orderer2.example.com Created 
+ Volume bft4_orderer4.example.com Creating 
+ Volume bft4_orderer4.example.com Created 
+ Volume bft4_peer0.org2.example.com Creating 
+ Volume bft4_peer0.org2.example.com Created 
+ Volume bft4_couchdb1 Creating 
+ Volume bft4_couchdb1 Created 
+ Volume bft4_couchdb0 Creating 
+ Volume bft4_couchdb0 Created 
+ Container couchdb1_bft4 Creating 
+ Container orderer1.example.com Creating 
+ Container orderer2.example.com Creating 
+ Container orderer4.example.com Creating 
+ Container orderer3.example.com Creating 
+ Container couchdb0_bft4 Creating 
+ Container orderer1.example.com Created 
+ Container orderer2.example.com Created 
+ Container orderer3.example.com Created 
+ Container orderer4.example.com Created 
+ Container couchdb0_bft4 Created 
+ Container peer0.org1.example.com_bft4 Creating 
+ Container couchdb1_bft4 Created 
+ Container peer0.org2.example.com_bft4 Creating 
+ Container peer0.org1.example.com_bft4 Created 
+ Container peer0.org2.example.com_bft4 Created 
+ Container couchdb1_bft4 Starting 
+ Container orderer2.example.com Starting 
+ Container orderer4.example.com Starting 
+ Container couchdb0_bft4 Starting 
+ Container orderer3.example.com Starting 
+ Container orderer1.example.com Starting 
+ Container couchdb1_bft4 Started 
+ Container peer0.org2.example.com_bft4 Starting 
+ Container couchdb0_bft4 Started 
+ Container peer0.org1.example.com_bft4 Starting 
+ Container orderer2.example.com Started 
+ Container orderer4.example.com Started 
+ Container orderer3.example.com Started 
+ Container orderer1.example.com Started 
+ Container peer0.org2.example.com_bft4 Started 
+ Container peer0.org1.example.com_bft4 Started 
+[0;32m[11:25:40] All orderers and peers run Fabric 3.0.x[0m
+[0;32m[11:25:40] Joining 4 orderers to ehrchannel...[0m
+[0;32m[11:25:48] Waiting 20 s for the ordering service to elect a leader...[0m
+[0;32m[11:26:08] Joining peers...[0m
+[34m2026-12-15 11:26:08.845 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-15 11:26:08.937 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[34m2026-12-15 11:26:08.983 +03 0001 INFO[0m [channelCmd] [34;1mInitCmdFactory[0m -> Endorser and orderer connections initialized
+[34m2026-12-15 11:26:09.061 +03 0002 INFO[0m [channelCmd] [34;1mexecuteJoin[0m -> Successfully submitted proposal to join channel
+[0;32m[11:26:14] Deploying EHR chaincode...[0m
+Error: chaincode install failed with status: 500 - failed to invoke backing implementation of 'InstallChaincode': could not build chaincode: docker build failed: docker image build failed: unexpected EOF
+[1;33m[11:26:21] WARNING: Setup of R4 failed twice — skipping this configuration.[0m
+[0;32m[11:26:21] Tearing down all Fabric networks...[0m
+[0;32m[11:26:29] All done in 2 minutes. Results: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results[0m
+[0;32m[11:26:29] Next: python3 /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/analysis/analyze.py /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results[0m

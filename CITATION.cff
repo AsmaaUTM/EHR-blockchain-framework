@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Scalable Blockchain Framework for EHR Management: data and code"
+authors:
+  - family-names: "Al-Doubaee"
+    given-names: "Asmaa Sheikhan Abdulrahman"
+    affiliation: "Universiti Teknologi Malaysia"
+  - family-names: "Hassan"
+    given-names: "Noor Hafizah"
+    affiliation: "Universiti Teknologi Malaysia"
+license: MIT
+date-released: 2026-12-22
+preferred-citation:
+  type: article
+  title: "Scalable Blockchain Framework for Electronic Health Record Management Using Optimized PBFT and Hybrid Off-Chain Storage"
+  authors:
+    - family-names: "Al-Doubaee"
+      given-names: "Asmaa Sheikhan Abdulrahman"
+    - family-names: "Hassan"
+      given-names: "Noor Hafizah"
+  journal: "Journal of Cloud Computing"
+  year: 2026
+  notes: "Under review (revised version)"

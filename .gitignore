@@ -1,0 +1,12 @@
+# build output
+optimized-pbft-prototype/opbft
+*.test
+*.prof
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+__MACOSX/

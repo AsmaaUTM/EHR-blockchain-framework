@@ -1,0 +1,126 @@
+[0;32m[12:13:29] ════════ D — run 1 of 3 ════════[0m
+[0;32m[12:13:29] Tearing down all Fabric networks...[0m
+[0;32m[12:13:35] Config D: generating crypto material (3 orderers, 2 peer orgs)...[0m
+[0;32m[12:13:35] Generating application-channel genesis block...[0m
+[34m2026-12-16 12:13:35.339 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-16 12:13:35.360 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-16 12:13:35.360 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> Orderer.EtcdRaft.Options unset, setting to tick_interval:"500ms" election_tick:10 heartbeat_tick:1 max_inflight_blocks:5 snapshot_interval_size:16777216 
+[34m2026-12-16 12:13:35.360 +03 0004 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/config-d/configtx.yaml
+[34m2026-12-16 12:13:35.363 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-16 12:13:35.363 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-16 12:13:35.363 +03 0007 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+[0;32m[12:13:35] Starting containers (raft3/docker-compose-raft3.yaml)...[0m
+time="2026-12-16T12:13:35+03:00" level=warning msg="/Users/asmaash/Final/hyperledger-caliper-simulation/raft3/docker-compose-raft3.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network raft3_fabric Creating 
+ Network raft3_fabric Created 
+ Volume raft3_orderer1data Creating 
+ Volume raft3_orderer1data Created 
+ Volume raft3_orderer2data Creating 
+ Volume raft3_orderer2data Created 
+ Volume raft3_orderer3data Creating 
+ Volume raft3_orderer3data Created 
+ Volume raft3_peer0org1data Creating 
+ Volume raft3_peer0org1data Created 
+ Volume raft3_peer0org2data Creating 
+ Volume raft3_peer0org2data Created 
+ Container orderer1.example.com Creating 
+ Container orderer2.example.com Creating 
+ Container couchdb1 Creating 
+ Container orderer3.example.com Creating 
+ Container couchdb0 Creating 
+ Container couchdb0 Created 
+ Container peer0.org1.example.com Creating 
+ Container couchdb1 Created 
+ Container peer0.org2.example.com Creating 
+ Container orderer3.example.com Created 
+ Container orderer2.example.com Created 
+ Container orderer1.example.com Created 
+ Container peer0.org2.example.com Created 
+ Container peer0.org1.example.com Created 
+ Container orderer1.example.com Starting 
+ Container orderer3.example.com Starting 
+ Container couchdb0 Starting 
+ Container couchdb1 Starting 
+ Container orderer2.example.com Starting 
+ Container orderer3.example.com Started 
+ Container couchdb0 Started 
+ Container peer0.org1.example.com Starting 
+ Container couchdb1 Started 
+ Container peer0.org2.example.com Starting 
+ Container orderer1.example.com Started 
+ Container orderer2.example.com Started 
+ Container peer0.org1.example.com Started 
+ Container peer0.org2.example.com Started 
+[0;32m[12:13:52] All orderers and peers run Fabric 2.5.x[0m
+[0;32m[12:13:52] Joining 3 orderers to ehrchannel...[0m
+[0;32m[12:13:58] Waiting 20 s for Raft leader election...[0m
+[0;32m[12:14:18] Joining peers...[0m
+[31m2026-12-16 12:14:18.794 +03 0001 ERRO[0m [comm.tls] [31;1mClientHandshake[0m -> Client TLS handshake failed after 7.092083ms with error: tls: failed to verify certificate: x509: certificate is valid for peer0.org1.example.com, peer0, not localhost remoteaddress=[::1]:7051
+[31m2026-12-16 12:14:19.807 +03 0002 ERRO[0m [comm.tls] [31;1mClientHandshake[0m -> Client TLS handshake failed after 6.902541ms with error: tls: failed to verify certificate: x509: certificate is valid for peer0.org1.example.com, peer0, not localhost remoteaddress=[::1]:7051
+[31m2026-12-16 12:14:21.603 +03 0003 ERRO[0m [comm.tls] [31;1mClientHandshake[0m -> Client TLS handshake failed after 5.404917ms with error: tls: failed to verify certificate: x509: certificate is valid for peer0.org1.example.com, peer0, not localhost remoteaddress=[::1]:7051
+Error: error getting endorser client for channel: endorser client failed to connect to localhost:7051: failed to create new connection: context deadline exceeded
+[1;33m[12:14:21] WARNING: Setup of D failed. Retrying once from a clean state...[0m
+[0;32m[12:14:21] Tearing down all Fabric networks...[0m
+[0;32m[12:14:29] Config D: generating crypto material (3 orderers, 2 peer orgs)...[0m
+[0;32m[12:14:30] Generating application-channel genesis block...[0m
+[34m2026-12-16 12:14:30.184 +03 0001 INFO[0m [common.tools.configtxgen] [34;1mmain[0m -> Loading configuration
+[34m2026-12-16 12:14:30.204 +03 0002 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> orderer type: etcdraft
+[34m2026-12-16 12:14:30.204 +03 0003 INFO[0m [common.tools.configtxgen.localconfig] [34;1mcompleteInitialization[0m -> Orderer.EtcdRaft.Options unset, setting to tick_interval:"500ms" election_tick:10 heartbeat_tick:1 max_inflight_blocks:5 snapshot_interval_size:16777216 
+[34m2026-12-16 12:14:30.204 +03 0004 INFO[0m [common.tools.configtxgen.localconfig] [34;1mLoad[0m -> Loaded configuration: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results/.netcfg/config-d/configtx.yaml
+[34m2026-12-16 12:14:30.207 +03 0005 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Generating genesis block
+[34m2026-12-16 12:14:30.207 +03 0006 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Creating application channel genesis block
+[34m2026-12-16 12:14:30.207 +03 0007 INFO[0m [common.tools.configtxgen] [34;1mdoOutputBlock[0m -> Writing genesis block
+[0;32m[12:14:30] Starting containers (raft3/docker-compose-raft3.yaml)...[0m
+time="2026-12-16T12:14:30+03:00" level=warning msg="/Users/asmaash/Final/hyperledger-caliper-simulation/raft3/docker-compose-raft3.yaml: the attribute `version` is obsolete, it will be ignored, please remove it to avoid potential confusion"
+ Network raft3_fabric Creating 
+ Network raft3_fabric Created 
+ Volume raft3_orderer2data Creating 
+ Volume raft3_orderer2data Created 
+ Volume raft3_orderer3data Creating 
+ Volume raft3_orderer3data Created 
+ Volume raft3_peer0org1data Creating 
+ Volume raft3_peer0org1data Created 
+ Volume raft3_peer0org2data Creating 
+ Volume raft3_peer0org2data Created 
+ Volume raft3_orderer1data Creating 
+ Volume raft3_orderer1data Created 
+ Container orderer1.example.com Creating 
+ Container orderer2.example.com Creating 
+ Container orderer3.example.com Creating 
+ Container couchdb0 Creating 
+ Container couchdb1 Creating 
+ Container orderer1.example.com Created 
+ Container orderer3.example.com Created 
+ Container couchdb1 Created 
+ Container peer0.org2.example.com Creating 
+ Container couchdb0 Created 
+ Container peer0.org1.example.com Creating 
+ Container orderer2.example.com Created 
+ Container peer0.org1.example.com Created 
+ Container peer0.org2.example.com Created 
+ Container orderer3.example.com Starting 
+ Container orderer2.example.com Starting 
+ Container couchdb1 Starting 
+ Container couchdb0 Starting 
+ Container orderer1.example.com Starting 
+ Container couchdb0 Started 
+ Container peer0.org1.example.com Starting 
+ Container couchdb1 Started 
+ Container peer0.org2.example.com Starting 
+ Container orderer2.example.com Started 
+ Container orderer1.example.com Started 
+ Container orderer3.example.com Started 
+ Container peer0.org1.example.com Started 
+ Container peer0.org2.example.com Started 
+[0;32m[12:14:47] All orderers and peers run Fabric 2.5.x[0m
+[0;32m[12:14:47] Joining 3 orderers to ehrchannel...[0m
+[0;32m[12:14:54] Waiting 20 s for Raft leader election...[0m
+[0;32m[12:15:14] Joining peers...[0m
+[31m2026-12-16 12:15:14.412 +03 0001 ERRO[0m [comm.tls] [31;1mClientHandshake[0m -> Client TLS handshake failed after 3.445709ms with error: tls: failed to verify certificate: x509: certificate is valid for peer0.org1.example.com, peer0, not localhost remoteaddress=[::1]:7051
+[31m2026-12-16 12:15:15.425 +03 0002 ERRO[0m [comm.tls] [31;1mClientHandshake[0m -> Client TLS handshake failed after 6.66425ms with error: tls: failed to verify certificate: x509: certificate is valid for peer0.org1.example.com, peer0, not localhost remoteaddress=[::1]:7051
+[31m2026-12-16 12:15:16.812 +03 0003 ERRO[0m [comm.tls] [31;1mClientHandshake[0m -> Client TLS handshake failed after 6.504125ms with error: tls: failed to verify certificate: x509: certificate is valid for peer0.org1.example.com, peer0, not localhost remoteaddress=[::1]:7051
+Error: error getting endorser client for channel: endorser client failed to connect to localhost:7051: failed to create new connection: context deadline exceeded
+[1;33m[12:15:17] WARNING: Setup of D failed twice — skipping this configuration.[0m
+[0;32m[12:15:17] Tearing down all Fabric networks...[0m
+[0;32m[12:15:25] All done in 1 minutes. Results: /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results[0m
+[0;32m[12:15:25] Next: python3 /Users/asmaash/Final/hyperledger-caliper-simulation/revision-experiments/analysis/analyze.py /Users/asmaash/Final/hyperledger-caliper-simulation/revision-results[0m

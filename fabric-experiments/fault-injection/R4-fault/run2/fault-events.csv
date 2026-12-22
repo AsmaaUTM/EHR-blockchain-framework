@@ -1,0 +1,5 @@
+epoch_ms,event,container,detail
+1797493069030,round_start,,
+1797493099283,kill,orderer1.example.com,raft leader
+1797493109836,new_leader,orderer3.example.com,10 s after kill
+1797493129856,restart,orderer1.example.com,

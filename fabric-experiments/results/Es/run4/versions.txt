@@ -1,0 +1,37 @@
+date_utc: 2026-12-16T09:08:25Z
+host: Darwin Asmaas-MacBook-Pro-2.local 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:18:49 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6000 arm64
+docker: 29.2.1
+docker_vm_cpus: 8
+docker_vm_mem_bytes: 10419134464
+node: v20.17.0
+caliper: 0.6.0
+chaincode_deployment: chaincode-as-a-service (image ehr-ccaas:1.0, node:18-alpine)
+containers:
+couchdb0_bft4	couchdb:3.3
+couchdb1_bft4	couchdb:3.3
+ehr-cc-org1	ehr-ccaas:1.0
+ehr-cc-org2	ehr-ccaas:1.0
+orderer1.example.com	hyperledger/fabric-orderer:3.0
+orderer2.example.com	hyperledger/fabric-orderer:3.0
+orderer3.example.com	hyperledger/fabric-orderer:3.0
+orderer4.example.com	hyperledger/fabric-orderer:3.0
+peer0.org1.example.com_bft4	hyperledger/fabric-peer:3.0
+peer0.org2.example.com_bft4	hyperledger/fabric-peer:3.0
+fabric_versions:
+  orderer4.example.com: v3.0.0
+  orderer2.example.com: v3.0.0
+  orderer3.example.com: v3.0.0
+  orderer1.example.com: v3.0.0
+  peer0.org2.example.com_bft4: v3.0.0
+  peer0.org1.example.com_bft4: v3.0.0
+container_limits:
+  ehr-cc-org2: mem=0 nanocpus=0
+  ehr-cc-org1: mem=0 nanocpus=0
+  peer0.org2.example.com_bft4: mem=838860800 nanocpus=0
+  peer0.org1.example.com_bft4: mem=838860800 nanocpus=0
+  couchdb0_bft4: mem=314572800 nanocpus=0
+  couchdb1_bft4: mem=314572800 nanocpus=0
+  orderer4.example.com: mem=838860800 nanocpus=0
+  orderer2.example.com: mem=838860800 nanocpus=0
+  orderer3.example.com: mem=838860800 nanocpus=0
+  orderer1.example.com: mem=838860800 nanocpus=0

@@ -1,0 +1,32 @@
+name: Fabric Network (Config C, regenerated)
+version: '2.0.0'
+caliper:
+  blockchain: fabric
+channels:
+  - channelName: ehrchannel
+    contracts:
+      - id: ehr
+        version: '1.0'
+organizations:
+  - mspid: Org1MSP
+    identities:
+      certificates:
+        - name: 'admin'
+          clientSignedCert:
+            path: '/Users/asmaash/fabric-samples/test-network/organizations/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp/signcerts/cert.pem'
+          clientPrivateKey:
+            path: '/Users/asmaash/fabric-samples/test-network/organizations/peerOrganizations/org1.example.com/users/Admin@org1.example.com/msp/keystore/144a87d1b085cd01bd58492bdc1549260ce710196445627ed947bf11a7ae199c_sk'
+    connectionProfile:
+      path: '/Users/asmaash/fabric-samples/test-network/organizations/peerOrganizations/org1.example.com/connection-org1.yaml'
+      discover: true
+  - mspid: Org2MSP
+    identities:
+      certificates:
+        - name: 'admin'
+          clientSignedCert:
+            path: '/Users/asmaash/fabric-samples/test-network/organizations/peerOrganizations/org2.example.com/users/Admin@org2.example.com/msp/signcerts/cert.pem'
+          clientPrivateKey:
+            path: '/Users/asmaash/fabric-samples/test-network/organizations/peerOrganizations/org2.example.com/users/Admin@org2.example.com/msp/keystore/3da512dfcecfa756c6ed914d3cc0369199e6c40a6cff5bb6e9d0530c036ce94d_sk'
+    connectionProfile:
+      path: '/Users/asmaash/fabric-samples/test-network/organizations/peerOrganizations/org2.example.com/connection-org2.yaml'
+      discover: true

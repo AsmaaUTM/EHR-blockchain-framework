@@ -1,0 +1,13 @@
+n,protocol,fault,runs,views_installed,stall_ms,lat_p50_ms,lat_p99_ms,goodput_tps,safety_ok,global_order_ok,unfinished
+"20","flat","equivocating leader, primary","5","1.0 ± 0.0","1087 ± 3","87 ± 0","112 ± 0","550 ± 0","True","True","0"
+"20","flat","leader crash, primary","5","1.0 ± 0.0","1334 ± 42","91 ± 0","1304 ± 42","499 ± 1","True","True","0"
+"20","two","equivocating leader, coordinating group","5","1.0 ± 0.0","1047 ± 29","45 ± 1","124 ± 0","520 ± 1","True","True","0"
+"20","two","equivocating leader, other group","5","1.0 ± 0.0","1030 ± 8","45 ± 1","124 ± 0","513 ± 3","True","True","0"
+"20","two","leader crash, coordinating group","5","1.0 ± 0.0","1022 ± 12","46 ± 0","864 ± 32","500 ± 1","True","True","0"
+"20","two","leader crash, other group","5","1.0 ± 0.0","1011 ± 16","46 ± 0","693 ± 77","500 ± 1","True","True","0"
+"50","flat","equivocating leader, primary","5","1.0 ± 0.0","1103 ± 5","89 ± 0","114 ± 0","550 ± 0","True","True","0"
+"50","flat","leader crash, primary","5","1.0 ± 0.0","2330 ± 26","98 ± 0","2301 ± 26","499 ± 1","True","True","0"
+"50","two","equivocating leader, coordinating group","5","1.0 ± 0.0","1039 ± 27","54 ± 0","126 ± 1","513 ± 0","True","True","0"
+"50","two","equivocating leader, other group","5","1.0 ± 0.0","1082 ± 51","54 ± 1","126 ± 0","505 ± 1","True","True","0"
+"50","two","leader crash, coordinating group","5","1.0 ± 0.0","1031 ± 6","54 ± 0","811 ± 21","500 ± 1","True","True","0"
+"50","two","leader crash, other group","5","1.0 ± 0.0","1048 ± 33","54 ± 0","208 ± 40","500 ± 1","True","True","0"

@@ -1,0 +1,48 @@
+# Caliper benchmark — revision runs (identical rounds, rates and transaction
+# counts to caliper-benchmark-raft.yaml used in the thesis). The only change
+# is the workload module, which adds per-transaction timing.
+test:
+  name: EHR revision benchmark
+  description: Identical four rounds to the thesis benchmark, with per-transaction timing.
+  workers:
+    number: 5
+  rounds:
+    - label: "Warmup"
+      txNumber: 200
+      rateControl:
+        type: fixed-load
+        opts:
+          transactionLoad: 2
+      workload:
+        module: revision-experiments/caliper/caliper-hybrid-workload-timed.js
+        arguments: { isReadRound: false, isWarmup: true, roundName: "R1_warmup" }
+
+    - label: "Hybrid Create Patient (Metadata Only)"
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 50
+      workload:
+        module: revision-experiments/caliper/caliper-hybrid-workload-timed.js
+        arguments: { isReadRound: false, isWarmup: false, roundName: "R2_write50" }
+
+    - label: "Hybrid Read Patient (Cache Hit)"
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      workload:
+        module: revision-experiments/caliper/caliper-hybrid-workload-timed.js
+        arguments: { isReadRound: true, isWarmup: false, roundName: "R3_read100" }
+
+    - label: "Stress Test (Write — High Load)"
+      txNumber: 1000
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 300
+      workload:
+        module: revision-experiments/caliper/caliper-hybrid-workload-timed.js
+        arguments: { isReadRound: false, isWarmup: false, roundName: "R4_stress300" }

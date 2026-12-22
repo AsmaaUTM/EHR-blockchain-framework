@@ -1,0 +1,758 @@
+[34m2026-12-16 07:54:57.548 UTC 0001 INFO[0m [localconfig] [34;1mcompleteInitialization[0m -> General.Cluster.ReplicationPolicy is ``, setting to `consensus`
+[34m2026-12-16 07:54:57.548 UTC 0002 INFO[0m [orderer.common.server] [34;1mprettyPrintStruct[0m -> Orderer config values:
+	General.ListenAddress = "0.0.0.0"
+	General.ListenPort = 10050
+	General.TLS.Enabled = true
+	General.TLS.PrivateKey = "/var/hyperledger/orderer/tls/server.key"
+	General.TLS.Certificate = "/var/hyperledger/orderer/tls/server.crt"
+	General.TLS.RootCAs = [/var/hyperledger/orderer/tls/ca.crt]
+	General.TLS.ClientAuthRequired = false
+	General.TLS.ClientRootCAs = []
+	General.TLS.TLSHandshakeTimeShift = 0s
+	General.Cluster.ListenAddress = ""
+	General.Cluster.ListenPort = 0
+	General.Cluster.ServerCertificate = ""
+	General.Cluster.ServerPrivateKey = ""
+	General.Cluster.ClientCertificate = "/var/hyperledger/orderer/tls/server.crt"
+	General.Cluster.ClientPrivateKey = "/var/hyperledger/orderer/tls/server.key"
+	General.Cluster.RootCAs = [/var/hyperledger/orderer/tls/ca.crt]
+	General.Cluster.DialTimeout = 5s
+	General.Cluster.RPCTimeout = 7s
+	General.Cluster.ReplicationBufferSize = 20971520
+	General.Cluster.ReplicationPullTimeout = 5s
+	General.Cluster.ReplicationRetryTimeout = 5s
+	General.Cluster.ReplicationMaxRetries = 12
+	General.Cluster.ReplicationPolicy = "consensus"
+	General.Cluster.SendBufferSize = 100
+	General.Cluster.CertExpirationWarningThreshold = 168h0m0s
+	General.Cluster.TLSHandshakeTimeShift = 0s
+	General.Keepalive.ServerMinInterval = 1m0s
+	General.Keepalive.ServerInterval = 2h0m0s
+	General.Keepalive.ServerTimeout = 20s
+	General.Backoff.BaseDelay = 1s
+	General.Backoff.Multiplier = 1.6
+	General.Backoff.MaxDelay = 2m0s
+	General.ConnectionTimeout = 0s
+	General.GenesisMethod = ""
+	General.GenesisFile = ""
+	General.BootstrapMethod = "none"
+	General.BootstrapFile = "/etc/hyperledger/fabric"
+	General.Profile.Enabled = false
+	General.Profile.Address = "0.0.0.0:6060"
+	General.LocalMSPDir = "/var/hyperledger/orderer/msp"
+	General.LocalMSPID = "OrdererMSP"
+	General.BCCSP.Default = "SW"
+	General.BCCSP.SW.Security = 256
+	General.BCCSP.SW.Hash = "SHA2"
+	General.BCCSP.SW.FileKeystore.KeyStorePath = ""
+	General.Authentication.TimeWindow = 15m0s
+	General.Authentication.NoExpirationChecks = false
+	General.MaxRecvMsgSize = 104857600
+	General.MaxSendMsgSize = 104857600
+	General.Throttling.Rate = 0
+	General.Throttling.InactivityTimeout = 5s
+	FileLedger.Location = "/var/hyperledger/production/orderer"
+	FileLedger.Prefix = ""
+	Debug.BroadcastTraceDir = ""
+	Debug.DeliverTraceDir = ""
+	Consensus = map[SnapDir:/var/hyperledger/production/orderer/etcdraft/snapshot WALDir:/var/hyperledger/production/orderer/etcdraft/wal]
+	Operations.ListenAddress = "0.0.0.0:20050"
+	Operations.TLS.Enabled = false
+	Operations.TLS.PrivateKey = ""
+	Operations.TLS.Certificate = ""
+	Operations.TLS.RootCAs = []
+	Operations.TLS.ClientAuthRequired = false
+	Operations.TLS.ClientRootCAs = []
+	Operations.TLS.TLSHandshakeTimeShift = 0s
+	Metrics.Provider = "disabled"
+	Metrics.Statsd.Network = "udp"
+	Metrics.Statsd.Address = "127.0.0.1:8125"
+	Metrics.Statsd.WriteInterval = 30s
+	Metrics.Statsd.Prefix = ""
+	ChannelParticipation.Enabled = true
+	ChannelParticipation.MaxRequestBodySize = 1048576
+	Admin.ListenAddress = "0.0.0.0:10053"
+	Admin.TLS.Enabled = true
+	Admin.TLS.PrivateKey = "/var/hyperledger/orderer/tls/server.key"
+	Admin.TLS.Certificate = "/var/hyperledger/orderer/tls/server.crt"
+	Admin.TLS.RootCAs = [/var/hyperledger/orderer/tls/ca.crt]
+	Admin.TLS.ClientAuthRequired = true
+	Admin.TLS.ClientRootCAs = [/var/hyperledger/orderer/tls/ca.crt]
+	Admin.TLS.TLSHandshakeTimeShift = 0s
+[34m2026-12-16 07:54:57.609 UTC 0003 INFO[0m [orderer.common.server] [34;1minitializeServerConfig[0m -> Starting orderer with TLS enabled
+[34m2026-12-16 07:54:57.609 UTC 0004 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Server #1]Server created
+[34m2026-12-16 07:54:57.627 UTC 0005 INFO[0m [blkstorage] [34;1mNewProvider[0m -> Creating new file ledger directory at /var/hyperledger/production/orderer/chains
+[34m2026-12-16 07:54:57.631 UTC 0006 INFO[0m [orderer.common.multichannel] [34;1mInitJoinBlockFileRepo[0m -> Channel Participation API enabled, registrar initializing with file repo /var/hyperledger/production/orderer/pendingops
+[34m2026-12-16 07:54:57.634 UTC 0007 INFO[0m [orderer.common.server] [34;1mMain[0m -> Starting without a system channel
+[34m2026-12-16 07:54:57.634 UTC 0008 INFO[0m [orderer.common.server] [34;1mMain[0m -> Setting up cluster
+[34m2026-12-16 07:54:57.634 UTC 0009 INFO[0m [orderer.common.server] [34;1mreuseListener[0m -> Cluster listener is not configured, defaulting to use the general listener on port 10050
+[34m2026-12-16 07:54:57.638 UTC 000a INFO[0m [certmonitor] [34;1mtrackCertExpiration[0m -> The enrollment certificate will expire on 2036-12-13 07:50:00 +0000 UTC
+[34m2026-12-16 07:54:57.638 UTC 000b INFO[0m [certmonitor] [34;1mtrackCertExpiration[0m -> The server TLS certificate will expire on 2036-12-13 07:50:00 +0000 UTC
+[34m2026-12-16 07:54:57.638 UTC 000c INFO[0m [certmonitor] [34;1mtrackCertExpiration[0m -> The client TLS certificate will expire on 2036-12-13 07:50:00 +0000 UTC
+[34m2026-12-16 07:54:57.638 UTC 000d INFO[0m [orderer.common.multichannel] [34;1mInitJoinBlockFileRepo[0m -> Channel Participation API enabled, registrar initializing with file repo /var/hyperledger/production/orderer/pendingops
+[34m2026-12-16 07:54:57.644 UTC 000e INFO[0m [orderer.consensus.smartbft] [34;1mNew[0m -> WAL Directory is /var/hyperledger/production/orderer/etcdraft/wal
+[34m2026-12-16 07:54:57.644 UTC 000f INFO[0m [orderer.common.multichannel] [34;1mstartChannels[0m -> Registrar initializing without a system channel, number of application channels: 0, with 0 consensus.Chain(s) and 0 follower.Chain(s)
+[34m2026-12-16 07:54:57.646 UTC 0010 INFO[0m [orderer.common.server] [34;1mMain[0m -> Starting orderer:
+ Version: v3.0.0
+ Commit SHA: 94590aa
+ Go version: go1.23.1
+ OS/Arch: linux/arm64
+[34m2026-12-16 07:54:57.647 UTC 0011 INFO[0m [orderer.common.server] [34;1mMain[0m -> Beginning to serve requests
+[34m2026-12-16 07:54:57.647 UTC 0012 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Server #1 ListenSocket #2]ListenSocket created
+[34m2026-12-16 07:55:23.395 UTC 0013 INFO[0m [comm.grpc.server] [34;1m1[0m -> streaming call completed grpc.service=orderer.Cluster grpc.method=Step grpc.peer_address=172.18.0.6:34652 grpc.peer_subject="CN=orderer1.example.com,L=San Francisco,ST=California,C=US" error="channel ehrchannel doesn't exist" grpc.code=Unknown grpc.call_duration=424.458µs
+[34m2026-12-16 07:55:23.890 UTC 0014 INFO[0m [comm.grpc.server] [34;1m1[0m -> streaming call completed grpc.service=orderer.Cluster grpc.method=Step grpc.peer_address=172.18.0.6:34652 grpc.peer_subject="CN=orderer1.example.com,L=San Francisco,ST=California,C=US" error="channel ehrchannel doesn't exist" grpc.code=Unknown grpc.call_duration=290.667µs
+[34m2026-12-16 07:55:24.628 UTC 0015 INFO[0m [blkstorage] [34;1mnewBlockfileMgr[0m -> Getting block information from block storage
+[34m2026-12-16 07:55:24.638 UTC 0016 INFO[0m [orderer.consensus.etcdraft] [34;1mHandleChain[0m -> EvictionSuspicion not set, defaulting to 10m0s
+[34m2026-12-16 07:55:24.638 UTC 0017 INFO[0m [orderer.consensus.etcdraft] [34;1mHandleChain[0m -> After eviction from the cluster Registrar.SwitchToFollower will be called, and the orderer will become a follower of the channel.
+[34m2026-12-16 07:55:24.638 UTC 0018 INFO[0m [orderer.consensus.etcdraft] [34;1mcreateOrReadWAL[0m -> No WAL data found, creating new WAL at path '/var/hyperledger/production/orderer/etcdraft/wal/ehrchannel' channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.642 UTC 0019 INFO[0m [orderer.common.multichannel] [34;1mcreateAsMember[0m -> Joining channel: {ehrchannel  consenter active 1}
+[34m2026-12-16 07:55:24.642 UTC 001a INFO[0m [orderer.consensus.etcdraft] [34;1mStart[0m -> Starting Raft node channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.643 UTC 001b INFO[0m [orderer.common.cluster] [34;1mConfigure[0m -> Entering, channel: ehrchannel, nodes: [ID: 1,
+Endpoint: orderer1.example.com:7050,
+ServerTLSCert:-----BEGIN CERTIFICATE-----
+MIICbDCCAhOgAwIBAgIQbdIEhHwO/JNirawU4oMHyDAKBggqhkjOPQQDAjBsMQsw
+CQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZy
+YW5jaXNjbzEUMBIGA1UEChMLZXhhbXBsZS5jb20xGjAYBgNVBAMTEXRsc2NhLmV4
+YW1wbGUuY29tMB4XDTI2MTIxNjA3NTAwMFoXDTM2MTIxMzA3NTAwMFowWTELMAkG
+A1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbiBGcmFu
+Y2lzY28xHTAbBgNVBAMTFG9yZGVyZXIxLmV4YW1wbGUuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAE7uJZIDtysqbQ+5Kva8Aw7rNv9a1tq+FszrbtK/Kq/2Cv
+uY0Zded6LRcawv+18Y6lg1rGluJPwL5BRIWpKcWc+KOBqTCBpjAOBgNVHQ8BAf8E
+BAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB/wQC
+MAAwKwYDVR0jBCQwIoAgMwUzC5m2mfXG4XwPRRi+AyIxn0Gh1J6gcQb1kX98bxsw
+OgYDVR0RBDMwMYIUb3JkZXJlcjEuZXhhbXBsZS5jb22CCG9yZGVyZXIxgglsb2Nh
+bGhvc3SHBH8AAAEwCgYIKoZIzj0EAwIDRwAwRAIgF3tawehmUcIklRib5wTTlGKZ
+MGkx7WIQzDKVgx1c7a4CIGf+UIp48nY0POGIlnFkQgWEpgvd27+KSrdxYOzSmIe8
+-----END CERTIFICATE-----
+,
+ClientTLSCert:-----BEGIN CERTIFICATE-----
+MIICbDCCAhOgAwIBAgIQbdIEhHwO/JNirawU4oMHyDAKBggqhkjOPQQDAjBsMQsw
+CQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZy
+YW5jaXNjbzEUMBIGA1UEChMLZXhhbXBsZS5jb20xGjAYBgNVBAMTEXRsc2NhLmV4
+YW1wbGUuY29tMB4XDTI2MTIxNjA3NTAwMFoXDTM2MTIxMzA3NTAwMFowWTELMAkG
+A1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbiBGcmFu
+Y2lzY28xHTAbBgNVBAMTFG9yZGVyZXIxLmV4YW1wbGUuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAE7uJZIDtysqbQ+5Kva8Aw7rNv9a1tq+FszrbtK/Kq/2Cv
+uY0Zded6LRcawv+18Y6lg1rGluJPwL5BRIWpKcWc+KOBqTCBpjAOBgNVHQ8BAf8E
+BAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB/wQC
+MAAwKwYDVR0jBCQwIoAgMwUzC5m2mfXG4XwPRRi+AyIxn0Gh1J6gcQb1kX98bxsw
+OgYDVR0RBDMwMYIUb3JkZXJlcjEuZXhhbXBsZS5jb22CCG9yZGVyZXIxgglsb2Nh
+bGhvc3SHBH8AAAEwCgYIKoZIzj0EAwIDRwAwRAIgF3tawehmUcIklRib5wTTlGKZ
+MGkx7WIQzDKVgx1c7a4CIGf+UIp48nY0POGIlnFkQgWEpgvd27+KSrdxYOzSmIe8
+-----END CERTIFICATE-----
+, ServerRootCA: [] ID: 2,
+Endpoint: orderer2.example.com:8050,
+ServerTLSCert:-----BEGIN CERTIFICATE-----
+MIICbTCCAhOgAwIBAgIQFtSkXUgdfCiHfuHmUPiTMDAKBggqhkjOPQQDAjBsMQsw
+CQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZy
+YW5jaXNjbzEUMBIGA1UEChMLZXhhbXBsZS5jb20xGjAYBgNVBAMTEXRsc2NhLmV4
+YW1wbGUuY29tMB4XDTI2MTIxNjA3NTAwMFoXDTM2MTIxMzA3NTAwMFowWTELMAkG
+A1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbiBGcmFu
+Y2lzY28xHTAbBgNVBAMTFG9yZGVyZXIyLmV4YW1wbGUuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAEPBzK6Wa4dysPZw1pQe+mbVvCLImpsgPp+7iNGBztVdOY
+WvA0G2iCWBTCOKK+L3R7wvBo/CAwxZxFahaabpSNZKOBqTCBpjAOBgNVHQ8BAf8E
+BAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB/wQC
+MAAwKwYDVR0jBCQwIoAgMwUzC5m2mfXG4XwPRRi+AyIxn0Gh1J6gcQb1kX98bxsw
+OgYDVR0RBDMwMYIUb3JkZXJlcjIuZXhhbXBsZS5jb22CCG9yZGVyZXIygglsb2Nh
+bGhvc3SHBH8AAAEwCgYIKoZIzj0EAwIDSAAwRQIhAIfkV5vKVwfQXxRWh8wlEo0I
+hdv6xd4E57FWAUvdOHwSAiBuqr/3qonZM1bmKHle6qnBFkQtkBlErYrLiab9R3Ok
+SQ==
+-----END CERTIFICATE-----
+,
+ClientTLSCert:-----BEGIN CERTIFICATE-----
+MIICbTCCAhOgAwIBAgIQFtSkXUgdfCiHfuHmUPiTMDAKBggqhkjOPQQDAjBsMQsw
+CQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZy
+YW5jaXNjbzEUMBIGA1UEChMLZXhhbXBsZS5jb20xGjAYBgNVBAMTEXRsc2NhLmV4
+YW1wbGUuY29tMB4XDTI2MTIxNjA3NTAwMFoXDTM2MTIxMzA3NTAwMFowWTELMAkG
+A1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbiBGcmFu
+Y2lzY28xHTAbBgNVBAMTFG9yZGVyZXIyLmV4YW1wbGUuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAEPBzK6Wa4dysPZw1pQe+mbVvCLImpsgPp+7iNGBztVdOY
+WvA0G2iCWBTCOKK+L3R7wvBo/CAwxZxFahaabpSNZKOBqTCBpjAOBgNVHQ8BAf8E
+BAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB/wQC
+MAAwKwYDVR0jBCQwIoAgMwUzC5m2mfXG4XwPRRi+AyIxn0Gh1J6gcQb1kX98bxsw
+OgYDVR0RBDMwMYIUb3JkZXJlcjIuZXhhbXBsZS5jb22CCG9yZGVyZXIygglsb2Nh
+bGhvc3SHBH8AAAEwCgYIKoZIzj0EAwIDSAAwRQIhAIfkV5vKVwfQXxRWh8wlEo0I
+hdv6xd4E57FWAUvdOHwSAiBuqr/3qonZM1bmKHle6qnBFkQtkBlErYrLiab9R3Ok
+SQ==
+-----END CERTIFICATE-----
+, ServerRootCA: [] ID: 3,
+Endpoint: orderer3.example.com:9050,
+ServerTLSCert:-----BEGIN CERTIFICATE-----
+MIICbDCCAhOgAwIBAgIQRXvbwtHBh0ATNt37wQvYQzAKBggqhkjOPQQDAjBsMQsw
+CQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZy
+YW5jaXNjbzEUMBIGA1UEChMLZXhhbXBsZS5jb20xGjAYBgNVBAMTEXRsc2NhLmV4
+YW1wbGUuY29tMB4XDTI2MTIxNjA3NTAwMFoXDTM2MTIxMzA3NTAwMFowWTELMAkG
+A1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbiBGcmFu
+Y2lzY28xHTAbBgNVBAMTFG9yZGVyZXIzLmV4YW1wbGUuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAEh1oT5O3Lcm8f4WCY6+EXWafiF0RooyiMg3ncfoeFp1o1
+s7NjgST1H7QtXYweemxnGVOMw96UZYmoAvqibKoWCqOBqTCBpjAOBgNVHQ8BAf8E
+BAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB/wQC
+MAAwKwYDVR0jBCQwIoAgMwUzC5m2mfXG4XwPRRi+AyIxn0Gh1J6gcQb1kX98bxsw
+OgYDVR0RBDMwMYIUb3JkZXJlcjMuZXhhbXBsZS5jb22CCG9yZGVyZXIzgglsb2Nh
+bGhvc3SHBH8AAAEwCgYIKoZIzj0EAwIDRwAwRAIgL94oaIdukYQPoGDrIpOaE4lE
+nm1bhWaA1j0wH+VnqdgCIBdh7qDXvVatoDg668OmIa2bm8Y2f/UoI9Jwhwr6+Ao4
+-----END CERTIFICATE-----
+,
+ClientTLSCert:-----BEGIN CERTIFICATE-----
+MIICbDCCAhOgAwIBAgIQRXvbwtHBh0ATNt37wQvYQzAKBggqhkjOPQQDAjBsMQsw
+CQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNU2FuIEZy
+YW5jaXNjbzEUMBIGA1UEChMLZXhhbXBsZS5jb20xGjAYBgNVBAMTEXRsc2NhLmV4
+YW1wbGUuY29tMB4XDTI2MTIxNjA3NTAwMFoXDTM2MTIxMzA3NTAwMFowWTELMAkG
+A1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDVNhbiBGcmFu
+Y2lzY28xHTAbBgNVBAMTFG9yZGVyZXIzLmV4YW1wbGUuY29tMFkwEwYHKoZIzj0C
+AQYIKoZIzj0DAQcDQgAEh1oT5O3Lcm8f4WCY6+EXWafiF0RooyiMg3ncfoeFp1o1
+s7NjgST1H7QtXYweemxnGVOMw96UZYmoAvqibKoWCqOBqTCBpjAOBgNVHQ8BAf8E
+BAMCBaAwHQYDVR0lBBYwFAYIKwYBBQUHAwEGCCsGAQUFBwMCMAwGA1UdEwEB/wQC
+MAAwKwYDVR0jBCQwIoAgMwUzC5m2mfXG4XwPRRi+AyIxn0Gh1J6gcQb1kX98bxsw
+OgYDVR0RBDMwMYIUb3JkZXJlcjMuZXhhbXBsZS5jb22CCG9yZGVyZXIzgglsb2Nh
+bGhvc3SHBH8AAAEwCgYIKoZIzj0EAwIDRwAwRAIgL94oaIdukYQPoGDrIpOaE4lE
+nm1bhWaA1j0wH+VnqdgCIBdh7qDXvVatoDg668OmIa2bm8Y2f/UoI9Jwhwr6+Ao4
+-----END CERTIFICATE-----
+, ServerRootCA: []]
+[34m2026-12-16 07:55:24.643 UTC 001c INFO[0m [orderer.common.cluster] [34;1mupdateStubInMapping[0m -> Allocating a new stub for node 1 with endpoint of orderer1.example.com:7050 for channel ehrchannel
+[34m2026-12-16 07:55:24.643 UTC 001d INFO[0m [orderer.common.cluster] [34;1mupdateStubInMapping[0m -> Deactivating node 1 in channel ehrchannel with endpoint of orderer1.example.com:7050 due to TLS certificate change
+[34m2026-12-16 07:55:24.643 UTC 001e INFO[0m [grpc] [34;1mInfof[0m -> [core] original dial target is: "orderer1.example.com:7050"
+[34m2026-12-16 07:55:24.643 UTC 001f INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Channel created
+[34m2026-12-16 07:55:24.643 UTC 0020 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]parsed dial target is: resolver.Target{URL:url.URL{Scheme:"passthrough", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/orderer1.example.com:7050", RawPath:"", OmitHost:false, ForceQuery:false, RawQuery:"", Fragment:"", RawFragment:""}}
+[34m2026-12-16 07:55:24.643 UTC 0021 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Channel authority set to "orderer1.example.com:7050"
+[34m2026-12-16 07:55:24.643 UTC 0022 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Resolver state updated: {
+  "Addresses": [
+    {
+      "Addr": "orderer1.example.com:7050",
+      "ServerName": "",
+      "Attributes": null,
+      "BalancerAttributes": null,
+      "Metadata": null
+    }
+  ],
+  "Endpoints": [
+    {
+      "Addresses": [
+        {
+          "Addr": "orderer1.example.com:7050",
+          "ServerName": "",
+          "Attributes": null,
+          "BalancerAttributes": null,
+          "Metadata": null
+        }
+      ],
+      "Attributes": null
+    }
+  ],
+  "ServiceConfig": null,
+  "Attributes": null
+} (resolver returned new addresses)
+[34m2026-12-16 07:55:24.643 UTC 0023 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Channel switches to new LB policy "pick_first"
+[34m2026-12-16 07:55:24.643 UTC 0024 INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000b5b200] Received new config {
+  "shuffleAddressList": false
+}, resolver state {
+  "Addresses": [
+    {
+      "Addr": "orderer1.example.com:7050",
+      "ServerName": "",
+      "Attributes": null,
+      "BalancerAttributes": null,
+      "Metadata": null
+    }
+  ],
+  "Endpoints": [
+    {
+      "Addresses": [
+        {
+          "Addr": "orderer1.example.com:7050",
+          "ServerName": "",
+          "Attributes": null,
+          "BalancerAttributes": null,
+          "Metadata": null
+        }
+      ],
+      "Attributes": null
+    }
+  ],
+  "ServiceConfig": null,
+  "Attributes": null
+}
+[34m2026-12-16 07:55:24.643 UTC 0025 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6 SubChannel #7]Subchannel created
+[34m2026-12-16 07:55:24.643 UTC 0026 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Channel Connectivity change to CONNECTING
+[34m2026-12-16 07:55:24.643 UTC 0027 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Channel exiting idle mode
+[34m2026-12-16 07:55:24.643 UTC 0028 INFO[0m [orderer.common.cluster] [34;1mupdateStubInMapping[0m -> Allocating a new stub for node 2 with endpoint of orderer2.example.com:8050 for channel ehrchannel
+[34m2026-12-16 07:55:24.643 UTC 0029 INFO[0m [orderer.common.cluster] [34;1mupdateStubInMapping[0m -> Deactivating node 2 in channel ehrchannel with endpoint of orderer2.example.com:8050 due to TLS certificate change
+[34m2026-12-16 07:55:24.644 UTC 002a INFO[0m [grpc] [34;1mInfof[0m -> [core] original dial target is: "orderer2.example.com:8050"
+[34m2026-12-16 07:55:24.644 UTC 002b INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6 SubChannel #7]Subchannel Connectivity change to CONNECTING
+[34m2026-12-16 07:55:24.644 UTC 002c INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Channel created
+[34m2026-12-16 07:55:24.644 UTC 002e INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000b5b200] Received SubConn state update: 0x4000b5b290, {ConnectivityState:CONNECTING ConnectionError:<nil> connectedAddress:{Addr: ServerName: Attributes:<nil> BalancerAttributes:<nil> Metadata:<nil>}}
+[34m2026-12-16 07:55:24.644 UTC 002f INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]parsed dial target is: resolver.Target{URL:url.URL{Scheme:"passthrough", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/orderer2.example.com:8050", RawPath:"", OmitHost:false, ForceQuery:false, RawQuery:"", Fragment:"", RawFragment:""}}
+[34m2026-12-16 07:55:24.644 UTC 0030 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Channel authority set to "orderer2.example.com:8050"
+[34m2026-12-16 07:55:24.644 UTC 002d INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6 SubChannel #7]Subchannel picks a new address "orderer1.example.com:7050" to connect
+[34m2026-12-16 07:55:24.645 UTC 0031 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Resolver state updated: {
+  "Addresses": [
+    {
+      "Addr": "orderer2.example.com:8050",
+      "ServerName": "",
+      "Attributes": null,
+      "BalancerAttributes": null,
+      "Metadata": null
+    }
+  ],
+  "Endpoints": [
+    {
+      "Addresses": [
+        {
+          "Addr": "orderer2.example.com:8050",
+          "ServerName": "",
+          "Attributes": null,
+          "BalancerAttributes": null,
+          "Metadata": null
+        }
+      ],
+      "Attributes": null
+    }
+  ],
+  "ServiceConfig": null,
+  "Attributes": null
+} (resolver returned new addresses)
+[34m2026-12-16 07:55:24.645 UTC 0032 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Channel switches to new LB policy "pick_first"
+[34m2026-12-16 07:55:24.645 UTC 0033 INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000112210] Received new config {
+  "shuffleAddressList": false
+}, resolver state {
+  "Addresses": [
+    {
+      "Addr": "orderer2.example.com:8050",
+      "ServerName": "",
+      "Attributes": null,
+      "BalancerAttributes": null,
+      "Metadata": null
+    }
+  ],
+  "Endpoints": [
+    {
+      "Addresses": [
+        {
+          "Addr": "orderer2.example.com:8050",
+          "ServerName": "",
+          "Attributes": null,
+          "BalancerAttributes": null,
+          "Metadata": null
+        }
+      ],
+      "Attributes": null
+    }
+  ],
+  "ServiceConfig": null,
+  "Attributes": null
+}
+[34m2026-12-16 07:55:24.645 UTC 0034 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8 SubChannel #9]Subchannel created
+[34m2026-12-16 07:55:24.645 UTC 0035 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Channel Connectivity change to CONNECTING
+[34m2026-12-16 07:55:24.645 UTC 0036 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Channel exiting idle mode
+[34m2026-12-16 07:55:24.645 UTC 0037 INFO[0m [orderer.common.cluster] [34;1mupdateStubInMapping[0m -> Allocating a new stub for node 3 with endpoint of orderer3.example.com:9050 for channel ehrchannel
+[34m2026-12-16 07:55:24.645 UTC 0038 INFO[0m [orderer.common.cluster] [34;1mupdateStubInMapping[0m -> Deactivating node 3 in channel ehrchannel with endpoint of orderer3.example.com:9050 due to TLS certificate change
+[34m2026-12-16 07:55:24.645 UTC 0039 INFO[0m [grpc] [34;1mInfof[0m -> [core] original dial target is: "orderer3.example.com:9050"
+[34m2026-12-16 07:55:24.645 UTC 003a INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Channel created
+[34m2026-12-16 07:55:24.645 UTC 003b INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]parsed dial target is: resolver.Target{URL:url.URL{Scheme:"passthrough", Opaque:"", User:(*url.Userinfo)(nil), Host:"", Path:"/orderer3.example.com:9050", RawPath:"", OmitHost:false, ForceQuery:false, RawQuery:"", Fragment:"", RawFragment:""}}
+[34m2026-12-16 07:55:24.645 UTC 003c INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8 SubChannel #9]Subchannel Connectivity change to CONNECTING
+[34m2026-12-16 07:55:24.645 UTC 003d INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Channel authority set to "orderer3.example.com:9050"
+[34m2026-12-16 07:55:24.645 UTC 003e INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8 SubChannel #9]Subchannel picks a new address "orderer2.example.com:8050" to connect
+[34m2026-12-16 07:55:24.645 UTC 003f INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000112210] Received SubConn state update: 0x4000112270, {ConnectivityState:CONNECTING ConnectionError:<nil> connectedAddress:{Addr: ServerName: Attributes:<nil> BalancerAttributes:<nil> Metadata:<nil>}}
+[34m2026-12-16 07:55:24.645 UTC 0040 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Resolver state updated: {
+  "Addresses": [
+    {
+      "Addr": "orderer3.example.com:9050",
+      "ServerName": "",
+      "Attributes": null,
+      "BalancerAttributes": null,
+      "Metadata": null
+    }
+  ],
+  "Endpoints": [
+    {
+      "Addresses": [
+        {
+          "Addr": "orderer3.example.com:9050",
+          "ServerName": "",
+          "Attributes": null,
+          "BalancerAttributes": null,
+          "Metadata": null
+        }
+      ],
+      "Attributes": null
+    }
+  ],
+  "ServiceConfig": null,
+  "Attributes": null
+} (resolver returned new addresses)
+[34m2026-12-16 07:55:24.645 UTC 0041 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Channel switches to new LB policy "pick_first"
+[34m2026-12-16 07:55:24.645 UTC 0042 INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000113d40] Received new config {
+  "shuffleAddressList": false
+}, resolver state {
+  "Addresses": [
+    {
+      "Addr": "orderer3.example.com:9050",
+      "ServerName": "",
+      "Attributes": null,
+      "BalancerAttributes": null,
+      "Metadata": null
+    }
+  ],
+  "Endpoints": [
+    {
+      "Addresses": [
+        {
+          "Addr": "orderer3.example.com:9050",
+          "ServerName": "",
+          "Attributes": null,
+          "BalancerAttributes": null,
+          "Metadata": null
+        }
+      ],
+      "Attributes": null
+    }
+  ],
+  "ServiceConfig": null,
+  "Attributes": null
+}
+[34m2026-12-16 07:55:24.645 UTC 0043 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10 SubChannel #11]Subchannel created
+[34m2026-12-16 07:55:24.645 UTC 0044 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Channel Connectivity change to CONNECTING
+[34m2026-12-16 07:55:24.645 UTC 0045 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Channel exiting idle mode
+[34m2026-12-16 07:55:24.645 UTC 0046 INFO[0m [orderer.common.cluster] [34;1mfunc1[0m -> 3 exists in both old and new membership for channel ehrchannel , skipping its deactivation
+[34m2026-12-16 07:55:24.645 UTC 0047 INFO[0m [orderer.common.cluster] [34;1mfunc1[0m -> 1 exists in both old and new membership for channel ehrchannel , skipping its deactivation
+[34m2026-12-16 07:55:24.645 UTC 0048 INFO[0m [orderer.common.cluster] [34;1mfunc1[0m -> 2 exists in both old and new membership for channel ehrchannel , skipping its deactivation
+[34m2026-12-16 07:55:24.645 UTC 0049 INFO[0m [orderer.common.cluster] [34;1mConfigure[0m -> Exiting
+[34m2026-12-16 07:55:24.645 UTC 004a INFO[0m [orderer.consensus.etcdraft] [34;1mstart[0m -> Starting raft node as part of a new channel channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.645 UTC 004b INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10 SubChannel #11]Subchannel Connectivity change to CONNECTING
+[34m2026-12-16 07:55:24.646 UTC 004d INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10 SubChannel #11]Subchannel picks a new address "orderer3.example.com:9050" to connect
+[34m2026-12-16 07:55:24.645 UTC 004c INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=() channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 004e INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000113d40] Received SubConn state update: 0x4000321bc0, {ConnectivityState:CONNECTING ConnectionError:<nil> connectedAddress:{Addr: ServerName: Attributes:<nil> BalancerAttributes:<nil> Metadata:<nil>}}
+[34m2026-12-16 07:55:24.646 UTC 004f INFO[0m [orderer.consensus.etcdraft] [34;1mbecomeFollower[0m -> 4 became follower at term 0 channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0050 INFO[0m [orderer.consensus.etcdraft] [34;1mnewRaft[0m -> newRaft 4 [peers: [], term: 0, commit: 0, applied: 0, lastindex: 0, lastterm: 0] channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0051 INFO[0m [orderer.consensus.etcdraft] [34;1mbecomeFollower[0m -> 4 became follower at term 1 channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0052 INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0053 INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0054 INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2 3) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0055 INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2 3 4) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.646 UTC 0056 INFO[0m [orderer.consensus.etcdraft] [34;1mrun[0m -> This node is picked to start campaign channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 0057 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6 SubChannel #7]Subchannel Connectivity change to READY
+[34m2026-12-16 07:55:24.648 UTC 0058 INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000b5b200] Received SubConn state update: 0x4000b5b290, {ConnectivityState:READY ConnectionError:<nil> connectedAddress:{Addr:orderer1.example.com:7050 ServerName:orderer1.example.com:7050 Attributes:<nil> BalancerAttributes:<nil> Metadata:<nil>}}
+[34m2026-12-16 07:55:24.648 UTC 0059 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #6]Channel Connectivity change to READY
+[34m2026-12-16 07:55:24.648 UTC 005a INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8 SubChannel #9]Subchannel Connectivity change to READY
+[34m2026-12-16 07:55:24.648 UTC 005b INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2 3 4) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 005c INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000112210] Received SubConn state update: 0x4000112270, {ConnectivityState:READY ConnectionError:<nil> connectedAddress:{Addr:orderer2.example.com:8050 ServerName:orderer2.example.com:8050 Attributes:<nil> BalancerAttributes:<nil> Metadata:<nil>}}
+[34m2026-12-16 07:55:24.648 UTC 005d INFO[0m [orderer.consensus.etcdraft] [34;1mapply[0m -> Applied config change to add node 1, current nodes in channel: [1 2 3 4] channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 005e INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #8]Channel Connectivity change to READY
+[34m2026-12-16 07:55:24.648 UTC 005f INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2 3 4) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 0060 INFO[0m [orderer.consensus.etcdraft] [34;1mapply[0m -> Applied config change to add node 2, current nodes in channel: [1 2 3 4] channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 0061 INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2 3 4) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 0062 INFO[0m [orderer.consensus.etcdraft] [34;1mapply[0m -> Applied config change to add node 3, current nodes in channel: [1 2 3 4] channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 0063 INFO[0m [orderer.consensus.etcdraft] [34;1mswitchToConfig[0m -> 4 switched to configuration voters=(1 2 3 4) channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.648 UTC 0064 INFO[0m [orderer.consensus.etcdraft] [34;1mapply[0m -> Applied config change to add node 4, current nodes in channel: [1 2 3 4] channel=ehrchannel node=4
+[34m2026-12-16 07:55:24.649 UTC 0065 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10 SubChannel #11]Subchannel Connectivity change to READY
+[34m2026-12-16 07:55:24.649 UTC 0066 INFO[0m [grpc] [34;1mInfof[0m -> [pick-first-lb] [pick-first-lb 0x4000113d40] Received SubConn state update: 0x4000321bc0, {ConnectivityState:READY ConnectionError:<nil> connectedAddress:{Addr:orderer3.example.com:9050 ServerName:orderer3.example.com:9050 Attributes:<nil> BalancerAttributes:<nil> Metadata:<nil>}}
+[34m2026-12-16 07:55:24.649 UTC 0067 INFO[0m [grpc] [34;1mAddTraceEvent[0m -> [core] [Channel #10]Channel Connectivity change to READY
+[34m2026-12-16 07:55:25.390 UTC 0068 INFO[0m [orderer.consensus.etcdraft] [34;1mStep[0m -> 4 [term: 1] received a MsgHeartbeat message with higher term from 1 [term: 2] channel=ehrchannel node=4
+[34m2026-12-16 07:55:25.390 UTC 0069 INFO[0m [orderer.consensus.etcdraft] [34;1mbecomeFollower[0m -> 4 became follower at term 2 channel=ehrchannel node=4
+[34m2026-12-16 07:55:25.390 UTC 006a INFO[0m [orderer.consensus.etcdraft] [34;1mrun[0m -> raft.node: 4 elected leader 1 at term 2 channel=ehrchannel node=4
+[34m2026-12-16 07:55:25.392 UTC 006b INFO[0m [orderer.consensus.etcdraft] [34;1mrun[0m -> Leader 1 is present, quit campaign channel=ehrchannel node=4
+[34m2026-12-16 07:55:25.392 UTC 006c INFO[0m [orderer.consensus.etcdraft] [34;1mrun[0m -> Raft leader changed: 0 -> 1 channel=ehrchannel node=4
+[34m2026-12-16 07:55:58.113 UTC 006d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [1] (Raft index: 6) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:00.259 UTC 006e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [2] (Raft index: 7) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:05.447 UTC 006f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [3] (Raft index: 8) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:12.709 UTC 0070 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [4] (Raft index: 9) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:49.281 UTC 0071 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c680] Closing: EOF
+[34m2026-12-16 07:56:49.281 UTC 0072 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c680] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:56:49.281 UTC 0073 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a4ea0] Closing: EOF
+[34m2026-12-16 07:56:49.282 UTC 0074 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a4ea0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:56:49.288 UTC 0075 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c9c0] Closing: EOF
+[34m2026-12-16 07:56:49.288 UTC 0076 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c9c0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:56:49.293 UTC 0077 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5040] Closing: EOF
+[34m2026-12-16 07:56:49.293 UTC 0078 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5040] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:56:49.309 UTC 0079 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d1e0] Closing: EOF
+[34m2026-12-16 07:56:49.309 UTC 007a INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d1e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:56:51.542 UTC 007b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [5] (Raft index: 10) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:52.902 UTC 007c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [6] (Raft index: 11) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:54.096 UTC 007d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [7] (Raft index: 12) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:54.966 UTC 007e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [8] (Raft index: 13) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:55.680 UTC 007f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [9] (Raft index: 14) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:56.338 UTC 0080 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [10] (Raft index: 15) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:56.923 UTC 0081 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [11] (Raft index: 16) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:57.465 UTC 0082 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [12] (Raft index: 17) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:57.969 UTC 0083 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [13] (Raft index: 18) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:58.446 UTC 0084 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [14] (Raft index: 19) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:58.887 UTC 0085 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [15] (Raft index: 20) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:59.330 UTC 0086 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [16] (Raft index: 21) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:56:59.744 UTC 0087 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [17] (Raft index: 22) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:00.152 UTC 0088 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [18] (Raft index: 23) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:00.551 UTC 0089 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [19] (Raft index: 24) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:00.938 UTC 008a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [20] (Raft index: 25) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:01.317 UTC 008b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [21] (Raft index: 26) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:01.687 UTC 008c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [22] (Raft index: 27) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:02.059 UTC 008d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [23] (Raft index: 28) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:02.412 UTC 008e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [24] (Raft index: 29) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:03.507 UTC 008f INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a51e0] Closing: EOF
+[34m2026-12-16 07:57:03.508 UTC 0090 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000f26000] Closing: EOF
+[34m2026-12-16 07:57:03.508 UTC 0091 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000f26000] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:03.508 UTC 0092 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d520] Closing: EOF
+[34m2026-12-16 07:57:03.508 UTC 0093 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f040] Closing: EOF
+[34m2026-12-16 07:57:03.508 UTC 0094 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f040] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:03.508 UTC 0095 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d520] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:03.508 UTC 0096 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d380] Closing: EOF
+[34m2026-12-16 07:57:03.508 UTC 0097 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d380] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:03.508 UTC 0098 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a51e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:13.694 UTC 0099 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a4ea0] Closing: EOF
+[34m2026-12-16 07:57:13.695 UTC 009a INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a4ea0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:13.696 UTC 009b INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5040] Closing: EOF
+[34m2026-12-16 07:57:13.696 UTC 009c INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5040] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:13.697 UTC 009d INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a51e0] Closing: EOF
+[34m2026-12-16 07:57:13.698 UTC 009e INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a51e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:13.698 UTC 009f INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f040] Closing: EOF
+[34m2026-12-16 07:57:13.698 UTC 00a0 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f040] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:13.704 UTC 00a1 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c680] Closing: EOF
+[34m2026-12-16 07:57:13.704 UTC 00a2 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c680] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:13.985 UTC 00a3 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [25] (Raft index: 30) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:14.182 UTC 00a4 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [26] (Raft index: 31) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:14.385 UTC 00a5 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [27] (Raft index: 32) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:14.581 UTC 00a6 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [28] (Raft index: 33) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:14.780 UTC 00a7 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [29] (Raft index: 34) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:14.983 UTC 00a8 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [30] (Raft index: 35) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:15.181 UTC 00a9 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [31] (Raft index: 36) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:15.385 UTC 00aa INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [32] (Raft index: 37) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:15.583 UTC 00ab INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [33] (Raft index: 38) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:15.780 UTC 00ac INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [34] (Raft index: 39) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:15.986 UTC 00ad INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [35] (Raft index: 40) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:16.181 UTC 00ae INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [36] (Raft index: 41) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:16.384 UTC 00af INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [37] (Raft index: 42) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:16.580 UTC 00b0 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [38] (Raft index: 43) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:16.782 UTC 00b1 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [39] (Raft index: 44) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:16.985 UTC 00b2 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [40] (Raft index: 45) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:17.183 UTC 00b3 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [41] (Raft index: 46) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:17.383 UTC 00b4 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [42] (Raft index: 47) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:17.581 UTC 00b5 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [43] (Raft index: 48) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:17.785 UTC 00b6 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [44] (Raft index: 49) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:17.981 UTC 00b7 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [45] (Raft index: 50) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:18.184 UTC 00b8 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [46] (Raft index: 51) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:18.381 UTC 00b9 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [47] (Raft index: 52) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:18.593 UTC 00ba INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [48] (Raft index: 53) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:18.784 UTC 00bb INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [49] (Raft index: 54) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:18.981 UTC 00bc INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [50] (Raft index: 55) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:19.182 UTC 00bd INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [51] (Raft index: 56) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:19.382 UTC 00be INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [52] (Raft index: 57) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:19.580 UTC 00bf INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [53] (Raft index: 58) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:19.783 UTC 00c0 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [54] (Raft index: 59) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:19.983 UTC 00c1 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [55] (Raft index: 60) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:20.182 UTC 00c2 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [56] (Raft index: 61) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:20.384 UTC 00c3 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [57] (Raft index: 62) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:20.580 UTC 00c4 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [58] (Raft index: 63) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:20.786 UTC 00c5 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [59] (Raft index: 64) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:20.982 UTC 00c6 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [60] (Raft index: 65) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:21.180 UTC 00c7 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [61] (Raft index: 66) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:21.395 UTC 00c8 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [62] (Raft index: 67) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:21.580 UTC 00c9 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [63] (Raft index: 68) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:21.783 UTC 00ca INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [64] (Raft index: 69) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:21.982 UTC 00cb INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [65] (Raft index: 70) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:22.176 UTC 00cc INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [66] (Raft index: 71) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:22.385 UTC 00cd INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [67] (Raft index: 72) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:22.580 UTC 00ce INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [68] (Raft index: 73) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:22.787 UTC 00cf INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [69] (Raft index: 74) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:22.983 UTC 00d0 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [70] (Raft index: 75) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:23.183 UTC 00d1 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [71] (Raft index: 76) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:23.384 UTC 00d2 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [72] (Raft index: 77) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:23.575 UTC 00d3 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [73] (Raft index: 78) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:23.783 UTC 00d4 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [74] (Raft index: 79) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:23.981 UTC 00d5 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [75] (Raft index: 80) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:24.177 UTC 00d6 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [76] (Raft index: 81) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:24.387 UTC 00d7 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [77] (Raft index: 82) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:24.579 UTC 00d8 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [78] (Raft index: 83) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:24.782 UTC 00d9 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [79] (Raft index: 84) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:24.986 UTC 00da INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [80] (Raft index: 85) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:25.181 UTC 00db INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [81] (Raft index: 86) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:25.382 UTC 00dc INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [82] (Raft index: 87) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:25.585 UTC 00dd INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [83] (Raft index: 88) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:25.779 UTC 00de INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [84] (Raft index: 89) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:25.891 UTC 00df INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [85] (Raft index: 90) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:26.086 UTC 00e0 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [86] (Raft index: 91) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:26.293 UTC 00e1 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [87] (Raft index: 92) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:26.492 UTC 00e2 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [88] (Raft index: 93) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:26.691 UTC 00e3 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [89] (Raft index: 94) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:26.890 UTC 00e4 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [90] (Raft index: 95) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:27.089 UTC 00e5 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [91] (Raft index: 96) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:27.289 UTC 00e6 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [92] (Raft index: 97) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:27.490 UTC 00e7 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [93] (Raft index: 98) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:27.689 UTC 00e8 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [94] (Raft index: 99) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:27.890 UTC 00e9 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [95] (Raft index: 100) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:28.089 UTC 00ea INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [96] (Raft index: 101) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:28.289 UTC 00eb INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [97] (Raft index: 102) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:28.493 UTC 00ec INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [98] (Raft index: 103) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:28.685 UTC 00ed INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [99] (Raft index: 104) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:28.892 UTC 00ee INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [100] (Raft index: 105) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:29.092 UTC 00ef INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [101] (Raft index: 106) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:29.292 UTC 00f0 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [102] (Raft index: 107) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:29.489 UTC 00f1 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [103] (Raft index: 108) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:29.693 UTC 00f2 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [104] (Raft index: 109) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:29.894 UTC 00f3 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [105] (Raft index: 110) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:30.092 UTC 00f4 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [106] (Raft index: 111) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:30.294 UTC 00f5 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [107] (Raft index: 112) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:30.491 UTC 00f6 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [108] (Raft index: 113) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:30.691 UTC 00f7 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [109] (Raft index: 114) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:30.888 UTC 00f8 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [110] (Raft index: 115) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:31.090 UTC 00f9 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [111] (Raft index: 116) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:31.315 UTC 00fa INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [112] (Raft index: 117) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:31.500 UTC 00fb INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [113] (Raft index: 118) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:31.690 UTC 00fc INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [114] (Raft index: 119) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:31.892 UTC 00fd INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [115] (Raft index: 120) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:32.095 UTC 00fe INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [116] (Raft index: 121) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:32.291 UTC 00ff INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [117] (Raft index: 122) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:32.489 UTC 0100 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [118] (Raft index: 123) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:32.691 UTC 0101 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [119] (Raft index: 124) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:32.889 UTC 0102 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [120] (Raft index: 125) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:33.087 UTC 0103 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [121] (Raft index: 126) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:33.294 UTC 0104 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [122] (Raft index: 127) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:33.489 UTC 0105 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [123] (Raft index: 128) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:33.689 UTC 0106 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [124] (Raft index: 129) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:57:34.785 UTC 0107 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a56c0] Closing: EOF
+[34m2026-12-16 07:57:34.785 UTC 0108 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a56c0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:34.785 UTC 0109 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5a00] Closing: EOF
+[34m2026-12-16 07:57:34.785 UTC 010a INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5a00] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:34.785 UTC 010b INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f1e0] Closing: EOF
+[34m2026-12-16 07:57:34.786 UTC 010c INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f1e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:34.785 UTC 010e INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000154000] Closing: EOF
+[34m2026-12-16 07:57:34.786 UTC 010f INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000154000] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:34.786 UTC 010d INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000316000] Closing: EOF
+[34m2026-12-16 07:57:34.787 UTC 0110 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000316000] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:44.950 UTC 0111 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f040] Closing: EOF
+[34m2026-12-16 07:57:44.950 UTC 0112 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f040] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:44.953 UTC 0113 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5040] Closing: EOF
+[34m2026-12-16 07:57:44.953 UTC 0114 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5040] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:44.955 UTC 0115 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a4ea0] Closing: EOF
+[34m2026-12-16 07:57:44.955 UTC 0116 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a4ea0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:44.955 UTC 0117 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a51e0] Closing: EOF
+[34m2026-12-16 07:57:44.955 UTC 0118 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a51e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:44.957 UTC 0119 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c680] Closing: EOF
+[34m2026-12-16 07:57:44.957 UTC 011a INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c680] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:56.174 UTC 011b INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5d40] Closing: EOF
+[34m2026-12-16 07:57:56.175 UTC 011c INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5ba0] Closing: EOF
+[34m2026-12-16 07:57:56.175 UTC 011d INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5ba0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:56.175 UTC 011e INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000154340] Closing: EOF
+[34m2026-12-16 07:57:56.175 UTC 011f INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c9c0] Closing: EOF
+[34m2026-12-16 07:57:56.175 UTC 0120 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000154340] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:56.175 UTC 0121 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001541a0] Closing: EOF
+[34m2026-12-16 07:57:56.175 UTC 0122 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001541a0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:56.175 UTC 0123 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001a5d40] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:57:56.175 UTC 0124 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035c9c0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:06.353 UTC 0125 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001544e0] Closing: EOF
+[34m2026-12-16 07:58:06.353 UTC 0126 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40001544e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:06.354 UTC 0127 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40003161a0] Closing: EOF
+[34m2026-12-16 07:58:06.354 UTC 0128 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x40003161a0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:06.355 UTC 0129 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d1e0] Closing: EOF
+[34m2026-12-16 07:58:06.355 UTC 012a INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400035d1e0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:06.357 UTC 012b INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f380] Closing: EOF
+[34m2026-12-16 07:58:06.357 UTC 012c INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f380] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:06.358 UTC 012d INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f520] Closing: EOF
+[34m2026-12-16 07:58:06.358 UTC 012e INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f520] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:06.543 UTC 012f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [125] (Raft index: 130) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.580 UTC 0130 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [126] (Raft index: 131) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.629 UTC 0131 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [127] (Raft index: 132) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.693 UTC 0132 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [128] (Raft index: 133) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.747 UTC 0133 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [129] (Raft index: 134) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.756 UTC 0134 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [130] (Raft index: 135) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.816 UTC 0135 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [131] (Raft index: 136) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.836 UTC 0136 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [132] (Raft index: 137) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.919 UTC 0137 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [133] (Raft index: 138) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.919 UTC 0138 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [134] (Raft index: 139) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:06.982 UTC 0139 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [135] (Raft index: 140) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.007 UTC 013a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [136] (Raft index: 141) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.008 UTC 013b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [137] (Raft index: 142) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.073 UTC 013c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [138] (Raft index: 143) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.091 UTC 013d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [139] (Raft index: 144) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.091 UTC 013e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [140] (Raft index: 145) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.173 UTC 013f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [141] (Raft index: 146) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.173 UTC 0140 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [142] (Raft index: 147) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.251 UTC 0141 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [143] (Raft index: 148) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.255 UTC 0142 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [144] (Raft index: 149) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.257 UTC 0143 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [145] (Raft index: 150) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.343 UTC 0144 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [146] (Raft index: 151) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.344 UTC 0145 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [147] (Raft index: 152) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.420 UTC 0146 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [148] (Raft index: 153) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.443 UTC 0147 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [149] (Raft index: 154) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.444 UTC 0148 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [150] (Raft index: 155) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.527 UTC 0149 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [151] (Raft index: 156) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.528 UTC 014a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [152] (Raft index: 157) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.548 UTC 014b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [153] (Raft index: 158) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.670 UTC 014c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [154] (Raft index: 159) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.671 UTC 014d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [155] (Raft index: 160) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.692 UTC 014e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [156] (Raft index: 161) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.692 UTC 014f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [157] (Raft index: 162) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.788 UTC 0150 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [158] (Raft index: 163) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.788 UTC 0151 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [159] (Raft index: 164) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.792 UTC 0152 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [160] (Raft index: 165) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.799 UTC 0153 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [161] (Raft index: 166) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.897 UTC 0154 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [162] (Raft index: 167) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.923 UTC 0155 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [163] (Raft index: 168) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:07.938 UTC 0156 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [164] (Raft index: 169) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.048 UTC 0157 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [165] (Raft index: 170) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.048 UTC 0158 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [166] (Raft index: 171) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.059 UTC 0159 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [167] (Raft index: 172) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.064 UTC 015a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [168] (Raft index: 173) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.160 UTC 015b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [169] (Raft index: 174) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.165 UTC 015c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [170] (Raft index: 175) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.166 UTC 015d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [171] (Raft index: 176) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.175 UTC 015e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [172] (Raft index: 177) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.275 UTC 015f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [173] (Raft index: 178) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.275 UTC 0160 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [174] (Raft index: 179) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.280 UTC 0161 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [175] (Raft index: 180) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.366 UTC 0162 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [176] (Raft index: 181) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.368 UTC 0163 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [177] (Raft index: 182) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.373 UTC 0164 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [178] (Raft index: 183) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.452 UTC 0165 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [179] (Raft index: 184) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.465 UTC 0166 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [180] (Raft index: 185) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.476 UTC 0167 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [181] (Raft index: 186) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.602 UTC 0168 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [182] (Raft index: 187) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.609 UTC 0169 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [183] (Raft index: 188) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.610 UTC 016a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [184] (Raft index: 189) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.827 UTC 016b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [185] (Raft index: 190) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.828 UTC 016c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [186] (Raft index: 191) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.845 UTC 016d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [187] (Raft index: 192) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.855 UTC 016e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [188] (Raft index: 193) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.982 UTC 016f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [189] (Raft index: 194) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.982 UTC 0170 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [190] (Raft index: 195) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.988 UTC 0171 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [191] (Raft index: 196) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.992 UTC 0172 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [192] (Raft index: 197) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:08.997 UTC 0173 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [193] (Raft index: 198) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.008 UTC 0174 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [194] (Raft index: 199) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.009 UTC 0175 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [195] (Raft index: 200) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.078 UTC 0176 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [196] (Raft index: 201) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.139 UTC 0177 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [197] (Raft index: 202) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.139 UTC 0178 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [198] (Raft index: 203) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.143 UTC 0179 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [199] (Raft index: 204) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.223 UTC 017a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [200] (Raft index: 205) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.224 UTC 017b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [201] (Raft index: 206) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.243 UTC 017c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [202] (Raft index: 207) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.244 UTC 017d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [203] (Raft index: 208) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.326 UTC 017e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [204] (Raft index: 209) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.327 UTC 017f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [205] (Raft index: 210) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.348 UTC 0180 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [206] (Raft index: 211) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.360 UTC 0181 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [207] (Raft index: 212) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.447 UTC 0182 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [208] (Raft index: 213) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.447 UTC 0183 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [209] (Raft index: 214) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.455 UTC 0184 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [210] (Raft index: 215) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.519 UTC 0185 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [211] (Raft index: 216) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.529 UTC 0186 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [212] (Raft index: 217) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.530 UTC 0187 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [213] (Raft index: 218) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.590 UTC 0188 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [214] (Raft index: 219) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.603 UTC 0189 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [215] (Raft index: 220) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.604 UTC 018a INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [216] (Raft index: 221) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.671 UTC 018b INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [217] (Raft index: 222) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.671 UTC 018c INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [218] (Raft index: 223) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.746 UTC 018d INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [219] (Raft index: 224) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.746 UTC 018e INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [220] (Raft index: 225) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.811 UTC 018f INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [221] (Raft index: 226) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.811 UTC 0190 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [222] (Raft index: 227) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.880 UTC 0191 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [223] (Raft index: 228) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:09.881 UTC 0192 INFO[0m [orderer.consensus.etcdraft] [34;1mwriteBlock[0m -> Writing block [224] (Raft index: 229) to ledger channel=ehrchannel node=4
+[34m2026-12-16 07:58:12.646 UTC 0193 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4002cc2000] Closing: EOF
+[34m2026-12-16 07:58:12.646 UTC 0194 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4002cc2000] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:12.651 UTC 0195 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000316340] Closing: EOF
+[34m2026-12-16 07:58:12.651 UTC 0197 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f6c0] Closing: EOF
+[34m2026-12-16 07:58:12.651 UTC 0196 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000154680] Closing: EOF
+[34m2026-12-16 07:58:12.652 UTC 019a INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f6c0] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:12.651 UTC 0198 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000316340] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:12.652 UTC 019b INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x4000154680] loopyWriter exiting with error: transport closed by client
+[34m2026-12-16 07:58:12.651 UTC 0199 INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f860] Closing: EOF
+[34m2026-12-16 07:58:12.652 UTC 019c INFO[0m [grpc] [34;1mInfof[0m -> [transport] [server-transport 0x400003f860] loopyWriter exiting with error: transport closed by client
