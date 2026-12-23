@@ -1,6 +1,6 @@
 # opbft — prototype of the two-level Optimized PBFT
 
-This is a standalone prototype of the consensus protocol described in Section 3 of the manuscript. The same code also contains flat PBFT as the baseline, so both protocols are measured under identical conditions.
+This is a standalone prototype of the consensus protocol described in Section 3.2 of the manuscript. The same code also contains flat PBFT as the baseline, so both protocols are measured under identical conditions.
 
 ## What is implemented
 
@@ -23,7 +23,7 @@ This is a standalone prototype of the consensus protocol described in Section 3 
 
 **Local transactions** need Level 1 only.
 
-**Message counts.** For a single transaction, the prototype sends exactly the number of messages given by Eq. (1) (flat PBFT, and a local transaction) and Eq. (2) (a cross-group transaction). `go test` checks this for n = 4 … 100.
+**Message counts.** For a single transaction, the prototype sends exactly the number of messages given by Eq. (5) (flat PBFT, and a local transaction) and Eq. (6) (a cross-group transaction). `go test` checks this for n = 4 … 100.
 
 **Faults that can be injected:**
 - a crash of the leader of any group (or of the flat PBFT primary);
@@ -50,7 +50,7 @@ Requires Go ≥ 1.22.
 
 ```
 go build -o opbft .          # Ed25519 (standard library); default
-go test ./...                # message counts = Eq. (1)/(2); fault tests
+go test ./...                # message counts = Eq. (5)/(6); fault tests
 ```
 
 With BLS12-381 signatures (min-sig; aggregate verified with one FastAggregateVerify):

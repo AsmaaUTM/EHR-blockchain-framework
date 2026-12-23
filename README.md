@@ -21,7 +21,7 @@ The framework has two parts:
 | Largest factor in Fabric latency | The state database (26-fold), not the consensus protocol |
 | SmartBFT vs Raft | SmartBFT faster with large blocks, slower with small blocks |
 | Leader-orderer crash on Fabric | Raft and SmartBFT both recovered (pauses of about 10 s and 36 s with default settings) |
-| Optimized PBFT prototype, message count | Exactly equal to Eqs. (1) and (2) for n = 4 to 100 |
+| Optimized PBFT prototype, message count | Exactly equal to Eqs. (5) and (6) for n = 4 to 100 |
 | Prototype vs flat PBFT, n = 100 | 12× fewer messages per transaction (32 vs 398) |
 | Prototype vs flat PBFT, n = 50, saturation | 12,000 tx/s carried; flat PBFT saturated at about 5,750 tx/s |
 | Prototype under faults | Recovered from a crashed or equivocating leader in about 1 s, no safety violation |
@@ -35,6 +35,8 @@ All 32 Fabric benchmark runs completed with zero failed transactions.
 ```
 .
 ├── fabric-experiments/
+│   ├── chaincode/          EHR chaincode (Node.js), deployed as chaincode-as-a-service
+│   ├── caliper/            Caliper workload modules and benchmark settings
 │   ├── scripts/            benchmark driver (run-all.sh, run-one.sh, monitor.sh, lib/common.sh)
 │   ├── results/            every Caliper run of the eight configurations
 │   │   ├── C, C-synthea, D, Dc, R4, E, Rs, Es/run*/
@@ -48,7 +50,7 @@ All 32 Fabric benchmark runs completed with zero failed transactions.
 ├── synthea-workload/       record manifest, off-chain store/retrieve timings, summary
 ├── bls-benchmark/          BLS12-381 vs ECDSA P-256 signing and verification costs
 ├── message-count-simulation/
-│                           simulation of Eqs. (1)-(2) and its complete output
+│                           simulation of Eqs. (5)-(6) and its complete output
 └── optimized-pbft-prototype/
                             Go prototype (two-level Optimized PBFT + flat PBFT),
                             tests, experiment scripts, raw results (E1-E5), figures
@@ -58,16 +60,17 @@ All 32 Fabric benchmark runs completed with zero failed transactions.
 
 | Folder | Paper section |
 |---|---|
-| `fabric-experiments/scripts`, `fabric-experiments/results` | 4.1–4.3, 5.1–5.4, Supplementary Table S3 |
-| `synthea-workload` | 4.4, 5.5 |
-| `fabric-experiments/fault-injection` | 4.5, 5.6 |
-| `bls-benchmark` | 4.6, 5.7 |
-| `message-count-simulation` | 3.3, Table 3, Supplementary S3 |
-| `optimized-pbft-prototype` | 4.7, 5.8, Supplementary S1–S2 |
+| `fabric-experiments/chaincode`, `fabric-experiments/caliper` | 3.1, 4.2, 4.4 |
+| `fabric-experiments/scripts`, `fabric-experiments/results` | 4.1–4.4, 5.1–5.2, Table 4, Supplementary Table S1 and Fig. S1 |
+| `fabric-experiments/fault-injection` | 4.5, 5.3, Table 6 |
+| `synthea-workload` | 4.6, 5.4, Table 7 |
+| `optimized-pbft-prototype` | 4.7, 5.5, Supplementary S3–S4 |
+| `message-count-simulation` | 3.2.1, 5.5, Table 8, Supplementary S5 |
+| `bls-benchmark` | 4.8, 5.6, Fig. 8 |
 
 ### Fabric configurations
 
-Block size is given as MaxMessageCount / PreferredMaxBytes (Table 5 of the paper).
+Block size is given as MaxMessageCount / PreferredMaxBytes (Table 4 of the paper).
 
 | Config | Ordering service | Fabric | Block size | State DB | Workload | Runs |
 |---|---|---|---|---|---|---|
@@ -98,7 +101,7 @@ python3 message_count_sim.py 5 4 1000   # [k] [n_min] [n_max]
 
 ```bash
 cd optimized-pbft-prototype
-go test ./...                               # message counts = Eqs. (1)-(2); fault tests
+go test ./...                               # message counts = Eqs. (5)-(6); fault tests
 go build -o opbft .
 
 ./opbft -proto two  -n 50 -rate 2000        # Optimized PBFT (two-level)
@@ -140,7 +143,7 @@ RUNS=5 ./run-all.sh E        # 5 runs of E
 
 `run-all.sh` builds a fresh network for every run and skips runs that are already finished, so it can be stopped and restarted. Paths to the Fabric networks and Caliper workspace are set in `lib/common.sh`; adjust them to your machine.
 
-The chaincode is deployed as an external service (chaincode-as-a-service). The endorsement policy is the channel default, `MAJORITY Endorsement`.
+The chaincode in `fabric-experiments/chaincode` is deployed as an external service (chaincode-as-a-service); the Caliper workload modules and benchmark settings are in `fabric-experiments/caliper`. The endorsement policy is the channel default, `MAJORITY Endorsement`.
 
 ---
 

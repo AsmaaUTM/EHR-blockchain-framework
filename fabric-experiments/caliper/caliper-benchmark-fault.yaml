@@ -1,0 +1,33 @@
+test:
+  name: EHR revision benchmark
+  description: 'Identical four rounds to the thesis benchmark, with per-transaction timing.'
+  workers:
+    number: 5
+  rounds:
+    - label: Warmup
+      txNumber: 200
+      rateControl:
+        type: fixed-load
+        opts:
+          transactionLoad: 2
+      workload:
+        module: revision-experiments/caliper/caliper-hybrid-workload-timed.js
+        arguments:
+          isReadRound: false
+          isWarmup: true
+          roundName: R1_warmup
+    - label: fault-write
+      rateControl:
+        type: fixed-rate
+        opts:
+          tps: 100
+      workload:
+        module: revision-experiments/caliper/caliper-hybrid-workload-timed.js
+        arguments:
+          isReadRound: false
+          isWarmup: false
+          roundName: R2_write50
+      description: >-
+        Steady writes at 100 TPS for 120 s; leader orderer killed and restarted
+        during the round
+      txDuration: 120
